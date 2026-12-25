@@ -1,0 +1,1014 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>The Ever-Changing Beauty of the Sky — Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Explore the ever-changing beauty of the sky, from soft morning light and drifting clouds to colorful sunsets and peaceful evening horizons."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F0F1E9;
+  --sage:#7D8174;
+  --clay:#93846F;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* HERO */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--sage);
+}
+
+.article-hero h1{
+  max-width:900px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--sage);
+}
+
+
+/* ARTICLE */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* NATURE LIST */
+
+.nature-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--cream);
+  border:1px solid var(--line);
+}
+
+.nature-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.nature-list ul{
+  margin-left:18px;
+}
+
+.nature-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.nature-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* CTA */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#B8BCAC;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* NATURE NOTE */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#EEF0E8;
+  border-left:3px solid var(--sage);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(125,129,116,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* BACK LINK */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* ADSTERRA */
+
+.adsterra-banner{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:30px 0;
+  overflow:hidden;
+}
+
+.adsterra-mobile{
+  display:none;
+}
+
+.adsterra-desktop{
+  display:flex;
+}
+
+@media(max-width:650px){
+
+  .adsterra-desktop{
+    display:none;
+  }
+
+  .adsterra-mobile{
+    display:flex;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:44px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .nature-list{
+    padding:25px 22px;
+  }
+
+  .nature-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:39px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SHARED HEADER -->
+
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Nature &amp; Outdoors
+    </div>
+
+    <h1>
+      The Ever-Changing
+      Beauty of the Sky
+    </h1>
+
+    <p class="article-intro">
+
+      From the first soft light of morning to the
+      warm colors of sunset, discover the quiet
+      beauty of a sky that never looks quite the same.
+
+    </p>
+
+    <div class="article-meta">
+
+      <span>Nature</span>
+      <span>6 min read</span>
+      <span>Evermere Journal</span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ARTICLE -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+      <p class="lead">
+
+        The sky is one of nature's most familiar
+        landscapes, yet it is never truly still.
+        Clouds drift across open space, sunlight
+        changes its color, and distant horizons
+        take on new shades as the day unfolds.
+
+      </p>
+
+      <p>
+
+        Sometimes the sky is clear and bright.
+        At other times, clouds gather into soft
+        layers or create dramatic patterns above
+        the landscape. Even a familiar view can
+        feel different when the atmosphere changes.
+
+      </p>
+
+      <p>
+
+        Taking a moment to look upward can reveal
+        a world of natural details. The changing
+        sky invites us to slow down, observe, and
+        appreciate the beauty of ordinary moments.
+
+      </p>
+
+
+      <!-- ADSTERRA MOBILE -->
+
+      <div class="adsterra-banner adsterra-mobile">
+
+        <script>
+          atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+
+      </div>
+
+
+      <!-- ADSTERRA DESKTOP -->
+
+      <div class="adsterra-banner adsterra-desktop">
+
+        <script>
+          atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+
+      </div>
+
+
+      <!-- SECTION 01 -->
+
+      <h2>
+        The quiet colors of morning
+      </h2>
+
+      <p>
+
+        Early morning often brings a gentle quality
+        of light. Before the day becomes bright,
+        the sky may appear pale blue, soft grey,
+        or touched with subtle shades of pink and gold.
+
+      </p>
+
+      <p>
+
+        As sunlight spreads across the horizon,
+        nearby trees, rooftops, fields, and distant
+        hills gradually become easier to see.
+        The changing light gives familiar places
+        a fresh appearance.
+
+      </p>
+
+      <p>
+
+        Morning skies are also a reminder that
+        natural beauty does not always need a
+        dramatic display. Sometimes the quietest
+        colors create the most memorable view.
+
+      </p>
+
+
+      <div class="nature-list">
+
+        <div class="nature-list-title">
+          Details to notice in the morning sky
+        </div>
+
+        <ul>
+
+          <li>
+            Soft colors appearing near the horizon.
+          </li>
+
+          <li>
+            The first sunlight touching distant landscapes.
+          </li>
+
+          <li>
+            Thin clouds catching the early light.
+          </li>
+
+          <li>
+            The gradual change from darkness to daylight.
+          </li>
+
+          <li>
+            The contrast between the sky and surrounding trees.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- SECTION 02 -->
+
+      <h2>
+        The changing shapes of clouds
+      </h2>
+
+      <p>
+
+        Clouds give the sky much of its character.
+        Some appear as thin, delicate streaks,
+        while others form broad layers or rounded
+        shapes that seem to change as they move.
+
+      </p>
+
+      <p>
+
+        Their appearance depends on atmospheric
+        conditions, including moisture, temperature,
+        and moving air. These natural processes
+        create patterns that can make the sky
+        look different from one hour to the next.
+
+      </p>
+
+      <p>
+
+        Watching clouds drift across the horizon
+        can be a simple outdoor activity. It offers
+        an opportunity to notice movement and
+        appreciate the changing atmosphere without
+        needing to go anywhere special.
+
+      </p>
+
+
+      <!-- CTA AFTER SECTION 02 -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Explore the Beauty Around You
+        </div>
+
+        <h2>
+          Find inspiration in every changing view.
+        </h2>
+
+        <p>
+
+          Discover more nature-inspired reflections
+          and peaceful outdoor ideas that celebrate
+          the small details of the world around us.
+
+        </p>
+
+        <a
+          href="natureidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Explore Nature Inspirations
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+      <!-- SECTION 03 -->
+
+      <h2>
+        The warm glow of sunset
+      </h2>
+
+      <p>
+
+        As the day moves toward evening, sunlight
+        travels through the atmosphere along a
+        different path. This can create the warm
+        colors often associated with sunset.
+
+      </p>
+
+      <p>
+
+        The horizon may take on shades of amber,
+        peach, rose, or muted purple. Clouds can
+        reflect these colors, creating layers of
+        light that gradually change as the sun
+        moves lower.
+
+      </p>
+
+      <p>
+
+        The view is different each evening.
+        Weather, cloud cover, and atmospheric
+        conditions all influence the colors and
+        patterns that appear.
+
+      </p>
+
+
+      <!-- NATURE NOTE -->
+
+      <div class="article-tip">
+
+        <p>
+
+          Every evening brings a different sky.
+          Sometimes the most beautiful moments
+          are the ones that ask only for a little
+          attention.
+
+        </p>
+
+      </div>
+
+
+      <!-- SECTION 04 -->
+
+      <h2>
+        How weather shapes the sky
+      </h2>
+
+      <p>
+
+        The appearance of the sky can offer clues
+        about changing weather. Clear conditions
+        may create wide open views, while clouds
+        can gather into layers that soften the light
+        or cover much of the horizon.
+
+      </p>
+
+      <p>
+
+        Wind influences how quickly clouds move,
+        while moisture in the atmosphere affects
+        their formation and appearance. These
+        connected elements create the variety
+        seen in everyday skies.
+
+      </p>
+
+      <p>
+
+        Observing the weather can make time
+        outdoors more interesting, but the sky
+        should never be treated as a substitute
+        for reliable weather forecasts when
+        planning outdoor activities.
+
+      </p>
+
+
+      <!-- SECTION 05 -->
+
+      <h2>
+        The beauty of a night sky
+      </h2>
+
+      <p>
+
+        When daylight fades, the sky takes on
+        another character. In places with limited
+        artificial lighting and suitable weather,
+        stars may become visible across the
+        darker horizon.
+
+      </p>
+
+      <p>
+
+        The night sky offers a different kind
+        of beauty from the colors of sunrise
+        and sunset. Its quieter appearance can
+        encourage curiosity about the moon,
+        constellations, and the wider universe.
+
+      </p>
+
+      <p>
+
+        A peaceful evening outdoors can become
+        an opportunity to notice these details.
+        Even a short moment spent looking upward
+        can make the familiar surroundings feel
+        a little more expansive.
+
+      </p>
+
+
+      <!-- SECTION 06 -->
+
+      <h2>
+        Creating a simple sky-watching ritual
+      </h2>
+
+      <p>
+
+        You do not need special equipment to
+        appreciate the sky. Choosing a comfortable
+        outdoor spot and taking a few minutes
+        to observe the view is enough to begin.
+
+      </p>
+
+      <p>
+
+        Some people enjoy noticing the sky at
+        the same time each day. Others prefer
+        to record changing cloud patterns or
+        the colors that appear at sunset.
+
+      </p>
+
+      <p>
+
+        These small habits can encourage a closer
+        connection with the natural environment.
+        They also offer a gentle pause in a day
+        that might otherwise feel busy.
+
+      </p>
+
+
+      <!-- SECTION 07 -->
+
+      <h2>
+        Photographing the changing sky
+      </h2>
+
+      <p>
+
+        The sky can be a rewarding subject for
+        photography because its appearance changes
+        so often. A simple photograph can preserve
+        a particular arrangement of clouds,
+        a soft evening color, or an unusual
+        pattern of light.
+
+      </p>
+
+      <p>
+
+        Including part of the surrounding landscape
+        can help give the image a sense of place.
+        Trees, hills, buildings, or distant fields
+        can provide a natural frame for the sky.
+
+      </p>
+
+      <p>
+
+        There is no need to capture every moment.
+        Sometimes observing the scene without a
+        camera is just as meaningful.
+
+      </p>
+
+
+      <!-- CONCLUSION -->
+
+      <h2>
+        Look up and notice the moment
+      </h2>
+
+      <p>
+
+        The sky is a reminder that nature is
+        constantly changing, even when the world
+        around us appears familiar. Morning light,
+        drifting clouds, warm sunsets, and quiet
+        evenings each offer a different experience.
+
+      </p>
+
+      <p>
+
+        These everyday scenes are easy to overlook
+        when attention is focused elsewhere.
+        Yet a brief pause to look upward can reveal
+        colors, shapes, and patterns that make
+        an ordinary day feel more memorable.
+
+      </p>
+
+      <p>
+
+        The beauty of the sky is always present
+        above us. All it asks is that we take
+        a moment to notice.
+
+      </p>
+
+
+      <!-- BACK LINK -->
+
+      <div class="back-link">
+
+        <a href="nature.html">
+          ← Back to Nature
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</main>
+
+
+<!-- SHARED FOOTER -->
+
+<div id="footer"></div>
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+</body>
+</html>
