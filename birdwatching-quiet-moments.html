@@ -1,0 +1,980 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>The Gentle Art of Birdwatching — Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Discover the gentle art of birdwatching, from listening to birdsong and observing natural habitats to finding quiet moments outdoors."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F0F1E9;
+  --sage:#7D8174;
+  --clay:#93846F;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* HERO */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--sage);
+}
+
+.article-hero h1{
+  max-width:900px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--sage);
+}
+
+
+/* ARTICLE */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* NATURE LIST */
+
+.nature-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--cream);
+  border:1px solid var(--line);
+}
+
+.nature-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.nature-list ul{
+  margin-left:18px;
+}
+
+.nature-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.nature-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* CTA */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#B8BCAC;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* NATURE NOTE */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#EEF0E8;
+  border-left:3px solid var(--sage);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(125,129,116,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* BACK LINK */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* ADSTERRA */
+
+.adsterra-banner{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:30px 0;
+  overflow:hidden;
+}
+
+.adsterra-mobile{
+  display:none;
+}
+
+.adsterra-desktop{
+  display:flex;
+}
+
+@media(max-width:650px){
+
+  .adsterra-desktop{
+    display:none;
+  }
+
+  .adsterra-mobile{
+    display:flex;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:44px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .nature-list{
+    padding:25px 22px;
+  }
+
+  .nature-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:39px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SHARED HEADER -->
+
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Nature &amp; Outdoors
+    </div>
+
+    <h1>
+      The Gentle Art
+      of Birdwatching
+    </h1>
+
+    <p class="article-intro">
+
+      Discover the quiet pleasure of observing birds,
+      listening to their calls, and noticing the
+      small moments of movement that bring nature
+      closer to everyday life.
+
+    </p>
+
+    <div class="article-meta">
+
+      <span>Nature</span>
+      <span>6 min read</span>
+      <span>Evermere Journal</span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ARTICLE -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+      <p class="lead">
+
+        A bird resting on a branch, a distant call
+        across an open field, or a small group moving
+        through the trees can turn an ordinary outdoor
+        moment into something worth remembering.
+        Birdwatching begins with the simple act of paying attention.
+
+      </p>
+
+      <p>
+
+        Unlike activities that require a detailed plan,
+        observing birds can happen almost anywhere.
+        A garden, a local park, a quiet woodland path,
+        or a stretch of countryside may all offer
+        opportunities to notice different species.
+
+      </p>
+
+      <p>
+
+        The experience is less about finding a rare
+        bird and more about becoming familiar with
+        the natural world. With patience, familiar
+        surroundings begin to reveal details that
+        might otherwise go unnoticed.
+
+      </p>
+
+
+      <!-- ADSTERRA MOBILE -->
+
+      <div class="adsterra-banner adsterra-mobile">
+
+        <script>
+          atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+
+      </div>
+
+
+      <!-- ADSTERRA DESKTOP -->
+
+      <div class="adsterra-banner adsterra-desktop">
+
+        <script>
+          atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+
+      </div>
+
+
+      <!-- SECTION 01 -->
+
+      <h2>
+        Learning to notice the details
+      </h2>
+
+      <p>
+
+        Birdwatching often begins with listening.
+        Different birds make different sounds, and
+        these calls can provide clues about what is
+        happening nearby.
+
+      </p>
+
+      <p>
+
+        A short repeated call may come from a bird
+        hidden among leaves, while a more distant
+        song may travel across an open landscape.
+        Taking a moment to listen can help you become
+        more aware of the activity around you.
+
+      </p>
+
+      <p>
+
+        Watching movement is equally useful.
+        The shape of a bird, the way it flies, and
+        the places where it rests can all help you
+        gradually recognize familiar visitors.
+
+      </p>
+
+
+      <div class="nature-list">
+
+        <div class="nature-list-title">
+          Small details worth noticing
+        </div>
+
+        <ul>
+
+          <li>
+            The colors and patterns of feathers.
+          </li>
+
+          <li>
+            Different shapes and sizes of birds.
+          </li>
+
+          <li>
+            The sounds heard in trees and open spaces.
+          </li>
+
+          <li>
+            How birds move between branches and the ground.
+          </li>
+
+          <li>
+            The kinds of habitats they prefer.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- SECTION 02 -->
+
+      <h2>
+        Finding birds in everyday places
+      </h2>
+
+      <p>
+
+        You do not need to travel far to begin
+        observing birds. Many species live close
+        to homes and regularly visit gardens,
+        parks, and other green spaces.
+
+      </p>
+
+      <p>
+
+        Trees and shrubs provide places for birds
+        to rest and find shelter. Open areas may
+        attract birds searching for food, while
+        ponds and wetlands can support a different
+        range of species.
+
+      </p>
+
+      <p>
+
+        Visiting the same location regularly can
+        make observations more rewarding. Over
+        time, you may notice seasonal visitors,
+        familiar calls, and changes in local bird
+        activity.
+
+      </p>
+
+
+      <!-- CTA AFTER SECTION 02 -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Discover the World of Nature
+        </div>
+
+        <h2>
+          Let curiosity lead you outdoors.
+        </h2>
+
+        <p>
+
+          Explore more nature-inspired ideas and
+          peaceful outdoor experiences that encourage
+          a closer connection with the world around you.
+
+        </p>
+
+        <a
+          href="natureidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Discover Nature Moments
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+      <!-- SECTION 03 -->
+
+      <h2>
+        The value of patience and quiet observation
+      </h2>
+
+      <p>
+
+        Birds can be easily disturbed by sudden
+        movement or loud sounds. A calm approach
+        makes it easier to observe their natural
+        behavior without interrupting it.
+
+      </p>
+
+      <p>
+
+        Find a suitable place to stand or sit,
+        remain at a respectful distance, and allow
+        the surroundings to settle. Sometimes the
+        most interesting moments happen after a
+        period of simply waiting.
+
+      </p>
+
+      <p>
+
+        Patience also changes the way you experience
+        time outdoors. Instead of moving quickly
+        from one place to another, you begin to
+        notice the small details around you.
+
+      </p>
+
+
+      <!-- NATURE NOTE -->
+
+      <div class="article-tip">
+
+        <p>
+
+          Birdwatching is not always about seeing
+          something extraordinary. Often, its
+          greatest reward is learning to notice
+          what has been there all along.
+
+        </p>
+
+      </div>
+
+
+      <!-- SECTION 04 -->
+
+      <h2>
+        Simple tools for a better experience
+      </h2>
+
+      <p>
+
+        Beginners can enjoy birdwatching without
+        complicated equipment. Comfortable clothing,
+        a little time, and an interest in observing
+        nature are often enough.
+
+      </p>
+
+      <p>
+
+        A small notebook can be useful for recording
+        the birds you notice, where you saw them,
+        and any interesting behavior. These notes
+        can help you recognize patterns during
+        future visits.
+
+      </p>
+
+      <p>
+
+        Binoculars may help when birds are farther
+        away, while a field guide or a reliable
+        identification resource can offer useful
+        information about local species.
+
+      </p>
+
+
+      <!-- SECTION 05 -->
+
+      <h2>
+        Understanding birds and their habitats
+      </h2>
+
+      <p>
+
+        Birds depend on different environments
+        for food, shelter, and nesting. Woodlands,
+        wetlands, grasslands, gardens, and coastal
+        areas each support their own variety of
+        wildlife.
+
+      </p>
+
+      <p>
+
+        Learning about these habitats adds another
+        layer to birdwatching. You begin to understand
+        why certain birds appear in particular places
+        and how changes in the environment may
+        affect their presence.
+
+      </p>
+
+      <p>
+
+        Seasonal changes also influence bird activity.
+        Some species remain in one region throughout
+        the year, while others move between locations
+        as conditions change.
+
+      </p>
+
+
+      <!-- SECTION 06 -->
+
+      <h2>
+        Watching wildlife responsibly
+      </h2>
+
+      <p>
+
+        Respectful observation helps keep birds and
+        their habitats safe. Staying on established
+        paths, keeping a suitable distance, and
+        avoiding unnecessary noise are simple ways
+        to reduce disturbance.
+
+      </p>
+
+      <p>
+
+        Nesting areas deserve particular care.
+        Approaching nests or trying to attract birds
+        too closely can interfere with their natural
+        behavior.
+
+      </p>
+
+      <p>
+
+        It is also important to follow local guidance
+        about feeding wildlife. Not every food is
+        suitable for birds, and feeding practices
+        can vary depending on the species and location.
+
+      </p>
+
+
+      <!-- CONCLUSION -->
+
+      <h2>
+        A quieter way to experience nature
+      </h2>
+
+      <p>
+
+        Birdwatching offers a simple reminder that
+        nature is full of small details. A familiar
+        garden can become more interesting when
+        you begin to recognize its regular visitors,
+        and an ordinary walk can reveal new sounds
+        and movements.
+
+      </p>
+
+      <p>
+
+        The experience does not need to be measured
+        by how many birds you identify. The time
+        spent observing, listening, and learning
+        is valuable in itself.
+
+      </p>
+
+      <p>
+
+        With patience and curiosity, birdwatching
+        becomes a gentle way to reconnect with the
+        outdoors and appreciate the life moving
+        quietly around us.
+
+      </p>
+
+
+      <!-- BACK LINK -->
+
+      <div class="back-link">
+
+        <a href="nature.html">
+          ← Back to Nature
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</main>
+
+
+<!-- SHARED FOOTER -->
+
+<div id="footer"></div>
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+</body>
+</html>
