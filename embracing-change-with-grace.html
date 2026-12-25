@@ -1,0 +1,1065 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<meta name="referrer" content="no-referrer">
+
+<title>Embracing Change With Grace | Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Discover thoughtful reflections on accepting change, adapting with patience, and finding new meaning in life's changing seasons."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F2EFEA;
+  --warm:#ECE8E1;
+  --clay:#9A806E;
+  --clay-dark:#806756;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--clay);
+}
+
+.article-hero h1{
+  max-width:850px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.05;
+  letter-spacing:-1.3px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--clay);
+}
+
+
+/* =====================================================
+   ARTICLE
+===================================================== */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* =====================================================
+   CHANGE LIST
+===================================================== */
+
+.change-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--warm);
+  border:1px solid var(--line);
+}
+
+.change-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.change-list ul{
+  margin-left:18px;
+}
+
+.change-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.change-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#C2B3A6;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:
+    transform .25s ease,
+    background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* =====================================================
+   REFLECTION BOX
+===================================================== */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#F1EEE8;
+  border-left:3px solid var(--clay);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(154,128,110,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* =====================================================
+   BACK LINK
+===================================================== */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:43px;
+    line-height:1.06;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .change-list{
+    padding:25px 22px;
+  }
+
+  .change-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:38px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     SHARED HEADER
+===================================================== -->
+
+<div id="header"></div>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Quotes &amp; Wisdom
+    </div>
+
+
+    <h1>
+      Embracing Change
+      With Grace
+    </h1>
+
+
+    <p class="article-intro">
+
+      Change is a natural part of life. Learning to
+      meet it with patience and an open perspective
+      can help us discover meaning in unfamiliar
+      beginnings.
+
+    </p>
+
+
+    <div class="article-meta">
+
+      <span>
+        Quotes
+      </span>
+
+      <span>
+        7 min read
+      </span>
+
+      <span>
+        Evermere Journal
+      </span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     ARTICLE
+===================================================== -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+
+      <p class="lead">
+
+        Change rarely arrives with a complete
+        explanation. Sometimes it appears through
+        a new opportunity, a different responsibility,
+        or a gradual shift in the things we once
+        considered familiar. Learning to embrace
+        these changes begins with allowing ourselves
+        time to understand them.
+
+      </p>
+
+
+      <p>
+
+        Familiar routines can provide comfort.
+        We become accustomed to certain places,
+        relationships, and ways of doing things.
+        When something changes, even a positive
+        development can require adjustment.
+
+      </p>
+
+
+      <p>
+
+        Embracing change does not mean pretending
+        every transition is easy. It means meeting
+        new circumstances with curiosity, patience,
+        and a willingness to discover what may
+        become possible.
+
+      </p>
+
+
+<style>
+.adsterra-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+  overflow: hidden;
+}
+
+.adsterra-mobile {
+  display: none;
+}
+
+.adsterra-desktop {
+  display: flex;
+}
+
+@media (max-width: 650px) {
+  .adsterra-desktop {
+    display: none;
+  }
+
+  .adsterra-mobile {
+    display: flex;
+  }
+}
+</style>
+
+<div class="adsterra-banner adsterra-mobile">
+<script>
+  atOptions = {
+    'key' : '5e7389eec83e9ea26406ae54b19b129f',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+</div>
+
+<div class="adsterra-banner adsterra-desktop">
+<script>
+  atOptions = {
+    'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+</div>
+
+
+
+      <!-- =================================================
+           SECTION 01
+      ================================================== -->
+
+      <h2>
+        Understanding the nature of change
+      </h2>
+
+
+      <p>
+
+        Change is not limited to major life events.
+        It can be found in the changing seasons,
+        evolving interests, new responsibilities,
+        and the gradual development of our
+        perspectives.
+
+      </p>
+
+
+      <p>
+
+        Some changes are planned, while others
+        arrive unexpectedly. Both can ask us to
+        reconsider familiar habits and understand
+        what is important in a different way.
+
+      </p>
+
+
+      <div class="change-list">
+
+        <div class="change-list-title">
+          Gentle ways to approach change
+        </div>
+
+        <ul>
+
+          <li>
+            Give yourself time to understand a new
+            situation.
+          </li>
+
+          <li>
+            Stay curious about unfamiliar possibilities.
+          </li>
+
+          <li>
+            Keep the values that continue to matter.
+          </li>
+
+          <li>
+            Recognize that adjustment can happen
+            gradually.
+          </li>
+
+          <li>
+            Allow new experiences to teach you
+            something unexpected.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 02
+      ================================================== -->
+
+      <h2>
+        Making peace with uncertainty
+      </h2>
+
+
+      <p>
+
+        One of the most difficult parts of change
+        can be the uncertainty that comes with it.
+        We may understand that something is different
+        without knowing exactly what will happen next.
+
+      </p>
+
+
+      <p>
+
+        In these moments, it can help to separate
+        what we know from what we are only imagining.
+        Focusing on the present situation makes
+        it easier to consider practical next steps
+        without trying to predict every possible outcome.
+
+      </p>
+
+
+      <p>
+
+        We do not need to have every answer before
+        moving forward. Sometimes clarity develops
+        through experience, thoughtful conversations,
+        and the small decisions we make along the way.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CTA — END OF SECTION 02
+      ================================================== -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Discover New Perspectives
+        </div>
+
+
+        <h2>
+          Find thoughtful ideas
+          for life's changing seasons.
+        </h2>
+
+
+        <p>
+
+          Explore more reflections on personal growth,
+          fresh perspectives, and the meaningful
+          experiences found in everyday life.
+
+        </p>
+
+
+        <a
+          href="quoteidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Discover More Ideas
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+
+      <!-- =================================================
+           SECTION 03
+      ================================================== -->
+
+      <h2>
+        Keeping what matters while growing
+      </h2>
+
+
+      <p>
+
+        Embracing change does not require leaving
+        every familiar thing behind. Some values,
+        relationships, and traditions can continue
+        to provide meaning even as other parts
+        of life develop.
+
+      </p>
+
+
+      <p>
+
+        The important part is recognizing what
+        deserves to remain and what may need
+        to evolve. This distinction allows us
+        to approach new circumstances without
+        losing sight of the things we value.
+
+      </p>
+
+
+      <p>
+
+        Growth can involve carrying meaningful
+        lessons into unfamiliar experiences,
+        allowing the past to inform the present
+        without deciding every part of the future.
+
+      </p>
+
+
+
+      <!-- =================================================
+           REFLECTION
+      ================================================== -->
+
+      <div class="article-tip">
+
+        <p>
+
+          Change does not ask us to forget where
+          we have been. It invites us to discover
+          what we can become from here.
+
+        </p>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 04
+      ================================================== -->
+
+      <h2>
+        Finding opportunities in new beginnings
+      </h2>
+
+
+      <p>
+
+        A new beginning can bring opportunities
+        that were difficult to imagine before
+        circumstances changed. A different routine
+        may introduce useful habits, while an
+        unfamiliar experience can reveal interests
+        we had not previously explored.
+
+      </p>
+
+
+      <p>
+
+        This does not mean every change immediately
+        feels positive. It simply means remaining
+        open to possibilities while taking the time
+        needed to understand the experience.
+
+      </p>
+
+
+      <p>
+
+        Sometimes the value of a new beginning
+        becomes visible only after we have lived
+        with it for a while.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 05
+      ================================================== -->
+
+      <h2>
+        Practicing patience through transitions
+      </h2>
+
+
+      <p>
+
+        Adjusting to something new is rarely
+        an instant process. Familiar routines
+        take time to replace, and new responsibilities
+        often require practice before they feel
+        natural.
+
+      </p>
+
+
+      <p>
+
+        Patience allows us to recognize that
+        learning and adjustment happen gradually.
+        Instead of expecting immediate confidence,
+        we can focus on understanding one part
+        of the experience at a time.
+
+      </p>
+
+
+      <p>
+
+        It can also help to appreciate small signs
+        of progress. A task that once felt unfamiliar
+        may become easier, and a new routine may
+        slowly find its place in everyday life.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 06
+      ================================================== -->
+
+      <h2>
+        Staying open to different perspectives
+      </h2>
+
+
+      <p>
+
+        Change can influence the way we understand
+        ourselves and the world around us.
+        Experiences that once seemed unusual
+        may eventually become familiar, while
+        long-held assumptions may deserve
+        a second look.
+
+      </p>
+
+
+      <p>
+
+        Remaining open to different perspectives
+        does not mean accepting every idea without
+        thought. It means being willing to listen,
+        consider new information, and reflect
+        before reaching a conclusion.
+
+      </p>
+
+
+      <p>
+
+        This openness can make transitions more
+        meaningful by allowing each experience
+        to contribute something to our understanding.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CONCLUSION
+      ================================================== -->
+
+      <h2>
+        Moving forward with grace
+      </h2>
+
+
+      <p>
+
+        Change is woven into the ordinary rhythm
+        of life. Some transitions are welcome,
+        others require patience, and many become
+        meaningful only with time.
+
+      </p>
+
+
+      <p>
+
+        Embracing change with grace means allowing
+        ourselves to learn, adapt, and remain
+        thoughtful as circumstances develop.
+        It means understanding that uncertainty
+        and possibility can exist together.
+
+      </p>
+
+
+      <p>
+
+        Perhaps the quiet wisdom of change is
+        this: we can respect what has been,
+        remain present with what is, and approach
+        what comes next with an open mind.
+
+      </p>
+
+
+
+      <!-- =================================================
+           BACK LINK
+      ================================================== -->
+
+      <div class="back-link">
+
+        <a href="quote.html">
+          ← Back to Quotes
+        </a>
+
+      </div>
+
+
+    </article>
+
+  </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     SHARED FOOTER
+===================================================== -->
+
+<div id="footer"></div>
+
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+
+</body>
+</html>
