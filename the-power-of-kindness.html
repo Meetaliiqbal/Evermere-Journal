@@ -1,0 +1,1020 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>The Quiet Power of Kindness | Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Explore the quiet power of kindness and discover how thoughtful gestures, compassion, and everyday consideration can make life more meaningful."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F2EFEA;
+  --warm:#ECE8E1;
+  --clay:#9A806E;
+  --clay-dark:#806756;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* HERO */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--clay);
+}
+
+.article-hero h1{
+  max-width:850px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.05;
+  letter-spacing:-1.3px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--clay);
+}
+
+
+/* ARTICLE */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* KINDNESS LIST */
+
+.kindness-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--warm);
+  border:1px solid var(--line);
+}
+
+.kindness-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.kindness-list ul{
+  margin-left:18px;
+}
+
+.kindness-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.kindness-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* CTA */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#C2B3A6;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* REFLECTION */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#F1EEE8;
+  border-left:3px solid var(--clay);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(154,128,110,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* BACK LINK */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:43px;
+    line-height:1.06;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .kindness-list{
+    padding:25px 22px;
+  }
+
+  .kindness-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:38px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- SHARED HEADER -->
+
+<div id="header"></div>
+
+
+
+<!-- HERO -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Quotes &amp; Wisdom
+    </div>
+
+    <h1>
+      The Quiet Power
+      of Kindness
+    </h1>
+
+    <p class="article-intro">
+
+      Kindness often appears in the smallest moments:
+      a thoughtful word, a little patience, or an
+      unexpected gesture. These simple acts can
+      bring warmth and meaning to everyday life.
+
+    </p>
+
+    <div class="article-meta">
+
+      <span>Quotes</span>
+      <span>7 min read</span>
+      <span>Evermere Journal</span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+
+<!-- ARTICLE -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+
+      <p class="lead">
+
+        Kindness does not always announce itself.
+        It can be found in a quiet moment of
+        consideration, in the willingness to listen,
+        or in the decision to make someone's day
+        a little easier. Its influence may be subtle,
+        but its meaning can remain long after
+        the moment has passed.
+
+      </p>
+
+
+      <p>
+
+        In a world that often moves quickly,
+        thoughtful gestures remind us to pay
+        attention to one another. They create
+        moments of connection that do not depend
+        on grand occasions or elaborate plans.
+
+      </p>
+
+
+      <p>
+
+        A kind response during a difficult
+        conversation, a sincere expression of
+        appreciation, or a little patience when
+        someone needs time can all communicate
+        something important: people matter.
+
+      </p>
+
+
+
+      <!-- ADSTERRA ADS -->
+
+      <style>
+      .adsterra-banner {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin: 30px 0;
+        overflow: hidden;
+      }
+
+      .adsterra-mobile {
+        display: none;
+      }
+
+      .adsterra-desktop {
+        display: flex;
+      }
+
+      @media (max-width: 650px) {
+        .adsterra-desktop {
+          display: none;
+        }
+
+        .adsterra-mobile {
+          display: flex;
+        }
+      }
+      </style>
+
+
+      <div class="adsterra-banner adsterra-mobile">
+        <script>
+          atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+      </div>
+
+
+      <div class="adsterra-banner adsterra-desktop">
+        <script>
+          atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+      </div>
+
+
+
+      <!-- SECTION 01 -->
+
+      <h2>
+        Understanding kindness beyond grand gestures
+      </h2>
+
+
+      <p>
+
+        Kindness is sometimes associated with
+        significant acts of generosity, but its
+        everyday expressions are often much
+        simpler. It can mean giving someone
+        your attention, respecting their time,
+        or choosing words with care.
+
+      </p>
+
+
+      <p>
+
+        These gestures may seem ordinary because
+        they happen so naturally. Yet they can
+        help create an environment where people
+        feel acknowledged and respected.
+
+      </p>
+
+
+      <div class="kindness-list">
+
+        <div class="kindness-list-title">
+          Everyday expressions of kindness
+        </div>
+
+        <ul>
+
+          <li>
+            Listening carefully without rushing
+            to respond.
+          </li>
+
+          <li>
+            Offering sincere appreciation for
+            someone's effort.
+          </li>
+
+          <li>
+            Being patient when circumstances
+            become difficult.
+          </li>
+
+          <li>
+            Respecting different experiences
+            and perspectives.
+          </li>
+
+          <li>
+            Offering practical help when it
+            is welcome.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- SECTION 02 -->
+
+      <h2>
+        The importance of thoughtful words
+      </h2>
+
+
+      <p>
+
+        Words have a way of shaping the atmosphere
+        of an interaction. A considerate response
+        can make a conversation feel more welcoming,
+        while a sincere compliment can remind
+        someone that their efforts have been noticed.
+
+      </p>
+
+
+      <p>
+
+        Thoughtful communication does not require
+        perfect language. It begins with considering
+        how our words may be received and choosing
+        to speak with honesty and respect.
+
+      </p>
+
+
+      <p>
+
+        Sometimes the most meaningful thing we
+        can offer is simply the space for another
+        person to explain what they are experiencing.
+        Listening without immediately judging or
+        interrupting can be an important expression
+        of care.
+
+      </p>
+
+
+
+      <!-- CTA AFTER SECTION 02 -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Explore More Thoughtful Ideas
+        </div>
+
+        <h2>
+          Discover reflections on living
+          with greater care and intention.
+        </h2>
+
+        <p>
+
+          Find more inspiring perspectives on
+          everyday wisdom, meaningful connections,
+          and the small choices that bring warmth
+          into daily life.
+
+        </p>
+
+        <a
+          href="quoteidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Explore More Reflections
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+
+      <!-- SECTION 03 -->
+
+      <h2>
+        Small actions can create meaningful connections
+      </h2>
+
+
+      <p>
+
+        Relationships are often strengthened
+        through repeated moments of consideration.
+        Remembering a detail someone shared,
+        checking in after an important event,
+        or making time for a conversation can
+        communicate genuine interest.
+
+      </p>
+
+
+      <p>
+
+        These actions do not need to be complicated.
+        Their value often comes from the attention
+        behind them. When kindness becomes part
+        of ordinary interactions, it can help
+        build trust and a sense of belonging.
+
+      </p>
+
+
+      <p>
+
+        Meaningful connections are rarely created
+        through one perfect moment. They develop
+        through consistency, respect, and the
+        willingness to understand one another.
+
+      </p>
+
+
+
+      <!-- REFLECTION -->
+
+      <div class="article-tip">
+
+        <p>
+
+          Kindness is often remembered not for
+          how much it cost, but for how thoughtfully
+          it was offered.
+
+        </p>
+
+      </div>
+
+
+
+      <!-- SECTION 04 -->
+
+      <h2>
+        Practicing kindness toward ourselves
+      </h2>
+
+
+      <p>
+
+        Kindness also has a place in the way
+        we treat ourselves. Everyday life can
+        bring responsibilities, unexpected
+        challenges, and moments when our plans
+        do not unfold as expected.
+
+      </p>
+
+
+      <p>
+
+        In these situations, a little patience
+        can make a difference. Allowing time
+        to learn, acknowledging our efforts,
+        and making room for rest are ways of
+        approaching ourselves with consideration.
+
+      </p>
+
+
+      <p>
+
+        Self-kindness is not about avoiding
+        responsibility. It is about recognizing
+        that growth often requires understanding
+        as well as effort.
+
+      </p>
+
+
+
+      <!-- SECTION 05 -->
+
+      <h2>
+        Kindness in moments of disagreement
+      </h2>
+
+
+      <p>
+
+        Differences of opinion are a natural
+        part of human interaction. People bring
+        different experiences, priorities,
+        and perspectives into conversations.
+
+      </p>
+
+
+      <p>
+
+        Kindness does not require us to agree
+        with everyone. It allows us to express
+        our views clearly while still respecting
+        the dignity of the person with whom
+        we disagree.
+
+      </p>
+
+
+      <p>
+
+        A thoughtful conversation makes room
+        for questions, careful listening, and
+        a willingness to understand what may
+        be behind another person's perspective.
+
+      </p>
+
+
+
+      <!-- SECTION 06 -->
+
+      <h2>
+        Making kindness part of everyday life
+      </h2>
+
+
+      <p>
+
+        Kindness becomes meaningful when it
+        moves beyond occasional gestures and
+        becomes part of our everyday choices.
+        It can influence how we communicate,
+        how we respond to difficulties, and
+        how we treat people whose experiences
+        differ from our own.
+
+      </p>
+
+
+      <p>
+
+        We can begin with simple intentions:
+        paying closer attention, expressing
+        appreciation, and choosing patience
+        when a situation allows it.
+
+      </p>
+
+
+      <p>
+
+        There is no need to make every interaction
+        extraordinary. Often, a consistent
+        willingness to be considerate is enough
+        to make ordinary moments feel more human.
+
+      </p>
+
+
+
+      <!-- CONCLUSION -->
+
+      <h2>
+        The lasting value of a kind approach
+      </h2>
+
+
+      <p>
+
+        Kindness is not measured only by the
+        size of a gesture. Its value can be
+        found in the care behind a decision,
+        the respect shown during a conversation,
+        and the attention given to another
+        person's experience.
+
+      </p>
+
+
+      <p>
+
+        Small acts may not transform everything
+        at once, but they can contribute to
+        a more thoughtful way of living.
+        They remind us that everyday interactions
+        are opportunities to show consideration
+        and build meaningful connections.
+
+      </p>
+
+
+      <p>
+
+        Perhaps the quiet power of kindness
+        lies in its simplicity. It asks us
+        to notice one another, respond with
+        care, and remember that even ordinary
+        moments can carry lasting meaning.
+
+      </p>
+
+
+
+      <!-- BACK LINK -->
+
+      <div class="back-link">
+
+        <a href="quote.html">
+          ← Back to Quotes
+        </a>
+
+      </div>
+
+
+    </article>
+
+  </div>
+
+</main>
+
+
+
+<!-- SHARED FOOTER -->
+
+<div id="footer"></div>
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+
+</body>
+</html>
