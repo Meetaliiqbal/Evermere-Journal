@@ -1,0 +1,703 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>Fresh Herbs in Everyday Cooking — Evermere Journal</title>
+
+<meta name="description" content="Discover how fresh herbs can bring fragrance, color, and depth to everyday cooking, with simple ideas for using, storing, and combining them.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --dark: #34332E;
+    --soft-dark: #55524B;
+    --paper: #FBFAF7;
+    --cream: #F4F1EA;
+    --sage: #7D8174;
+    --clay: #9B806B;
+    --body: #706D66;
+    --muted: #9A968E;
+    --line: rgba(52,51,46,.11);
+    --max: 760px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--paper);
+    color: var(--body);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+}
+
+.article-hero {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 95px 24px 55px;
+    text-align: center;
+}
+
+.article-category {
+    display: inline-block;
+    color: var(--sage);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.article-hero h1 {
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(38px, 6vw, 57px);
+    font-weight: 400;
+    line-height: 1.17;
+    max-width: 760px;
+    margin: 0 auto 22px;
+}
+
+.article-intro {
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--body);
+}
+
+.article-meta {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.article-divider {
+    width: 45px;
+    height: 1px;
+    background: var(--clay);
+    margin: 35px auto 0;
+}
+
+.article-wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 20px 24px 90px;
+}
+
+.article-lead {
+    color: var(--soft-dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    line-height: 1.65;
+    margin-bottom: 45px;
+}
+
+.article-section {
+    margin-bottom: 43px;
+}
+
+.section-number {
+    display: block;
+    color: var(--clay);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.article-section h2 {
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.article-section h3 {
+    color: var(--soft-dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin: 25px 0 10px;
+}
+
+.article-section p {
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+.quick-list {
+    list-style: none;
+    margin: 20px 0 25px;
+}
+
+.quick-list li {
+    position: relative;
+    padding: 11px 0 11px 24px;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.quick-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--clay);
+}
+
+.article-tip {
+    background: var(--cream);
+    border-left: 2px solid var(--sage);
+    padding: 22px 25px;
+    margin: 27px 0;
+}
+
+.article-tip strong {
+    display: block;
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+
+.article-tip p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.article-cta {
+    background: var(--dark);
+    padding: 38px 32px;
+    margin: 48px 0;
+    text-align: center;
+}
+
+.article-cta .cta-label {
+    color: #C6B5A3;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.article-cta h2 {
+    color: #FBFAF7;
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.article-cta p {
+    max-width: 470px;
+    margin: 0 auto 23px;
+    color: rgba(251,250,247,.72);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #F4F1EA;
+    color: var(--dark);
+    text-decoration: none;
+    padding: 13px 24px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    transition: background .25s ease;
+}
+
+.cta-button:hover {
+    background: #DED6C9;
+}
+
+.article-closing {
+    border-top: 1px solid var(--line);
+    padding-top: 30px;
+    margin-top: 50px;
+}
+
+.article-closing p {
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--sage);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.back-link:hover {
+    color: var(--clay);
+}
+
+/* Adsterra Banner */
+
+.adsterra-banner {
+    width: 100%;
+    min-height: 90px;
+    margin: 35px auto 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.adsterra-banner iframe {
+    max-width: 100%;
+    border: 0;
+}
+
+.adsterra-mobile {
+    display: none;
+}
+
+@media (max-width: 600px) {
+
+    .article-hero {
+        padding: 70px 22px 40px;
+    }
+
+    .article-hero h1 {
+        font-size: 39px;
+    }
+
+    .article-intro {
+        font-size: 14px;
+    }
+
+    .article-wrap {
+        padding: 15px 22px 65px;
+    }
+
+    .article-lead {
+        font-size: 20px;
+    }
+
+    .article-section h2 {
+        font-size: 26px;
+    }
+
+    .article-cta {
+        padding: 32px 22px;
+    }
+
+    .article-cta h2 {
+        font-size: 25px;
+    }
+
+    .adsterra-desktop {
+        display: none;
+    }
+
+    .adsterra-mobile {
+        display: flex;
+        min-height: 50px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<header class="article-hero">
+
+    <span class="article-category">Food & Kitchen</span>
+
+    <h1>Fresh Herbs in Everyday Cooking</h1>
+
+    <p class="article-intro">
+        A handful of fresh herbs can transform familiar meals into something
+        fragrant, colorful, and full of character. Discover simple ways to
+        bring their natural freshness into your everyday kitchen.
+    </p>
+
+    <div class="article-meta">
+        Evermere Journal &nbsp; · &nbsp; Food & Everyday Living
+    </div>
+
+    <div class="article-divider"></div>
+
+</header>
+
+<main class="article-wrap">
+
+    <p class="article-lead">
+        There is something quietly wonderful about fresh herbs. Their fragrance
+        fills a kitchen, their colors brighten a plate, and even the simplest
+        ingredients can feel more considered when a few fresh leaves are added.
+    </p>
+
+    <p>
+        From the familiar scent of basil to the earthy character of rosemary,
+        herbs have long been part of home cooking. They do not need complicated
+        recipes or elaborate techniques to make a difference. Often, a small
+        amount is enough to introduce a new layer of flavor to something
+        already familiar.
+    </p>
+
+    <p>
+        Learning to use fresh herbs is less about following strict rules and
+        more about understanding their individual qualities. With a little
+        attention, they can become a natural part of everyday meals.
+    </p>
+
+    <!-- Adsterra Mobile Banner -->
+
+    <div class="adsterra-banner adsterra-mobile">
+        <script>
+        atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+        };
+        </script>
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+    </div>
+
+    <!-- Adsterra Desktop Banner -->
+
+    <div class="adsterra-banner adsterra-desktop">
+        <script>
+        atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+        </script>
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+    </div>
+
+    <!-- SECTION 01 -->
+
+    <section class="article-section">
+
+        <span class="section-number">01 — GETTING TO KNOW YOUR HERBS</span>
+
+        <h2>Every Herb Has Its Own Character</h2>
+
+        <p>
+            Fresh herbs are not interchangeable. Each one brings a different
+            fragrance, texture, and personality to a dish. Some are delicate
+            and refreshing, while others have a deeper, more distinctive
+            presence.
+        </p>
+
+        <p>
+            Basil, for example, has a gentle sweetness that works beautifully
+            with tomatoes, soft cheeses, and simple vegetable dishes. Parsley
+            is clean and fresh, making it a versatile addition to salads,
+            grains, and cooked meals. Mint introduces a cooling quality, while
+            rosemary offers a more pronounced, woodsy fragrance.
+        </p>
+
+        <h3>A Few Kitchen Favorites</h3>
+
+        <ul class="quick-list">
+            <li><strong>Basil:</strong> A fragrant choice for tomatoes, pasta, and fresh salads.</li>
+            <li><strong>Parsley:</strong> A bright, versatile herb for grains, vegetables, and sauces.</li>
+            <li><strong>Mint:</strong> Adds a refreshing note to drinks, fruit, and light dishes.</li>
+            <li><strong>Rosemary:</strong> Pairs naturally with roasted vegetables and hearty meals.</li>
+            <li><strong>Thyme:</strong> Brings a subtle earthy quality to soups and slow-cooked dishes.</li>
+            <li><strong>Coriander:</strong> Offers a lively, distinctive flavor in many everyday recipes.</li>
+        </ul>
+
+        <p>
+            Instead of keeping every variety on hand, begin with two or three
+            that suit the meals you already enjoy. Familiarity makes it easier
+            to recognize how much to use and which combinations feel balanced.
+        </p>
+
+    </section>
+
+    <!-- SECTION 02 -->
+
+    <section class="article-section">
+
+        <span class="section-number">02 — ADDING FRESHNESS TO DAILY MEALS</span>
+
+        <h2>Small Additions, Meaningful Differences</h2>
+
+        <p>
+            One of the easiest ways to use fresh herbs is to add them to meals
+            that are already part of your routine. A simple bowl of soup, a
+            plate of roasted vegetables, or a homemade sandwich can all benefit
+            from a little fresh greenery.
+        </p>
+
+        <p>
+            Soft herbs such as basil, parsley, and mint are often best added
+            near the end of cooking. Their delicate fragrance can become less
+            noticeable when exposed to prolonged heat. Heartier herbs such as
+            rosemary and thyme can be introduced earlier, allowing their
+            flavors to develop gradually.
+        </p>
+
+        <h3>Simple Ways to Use Them</h3>
+
+        <ul class="quick-list">
+            <li>Scatter chopped parsley over a warm bowl of vegetable soup.</li>
+            <li>Add torn basil leaves to a tomato and cheese salad.</li>
+            <li>Mix chopped mint into a simple yogurt dressing.</li>
+            <li>Combine thyme with olive oil before roasting vegetables.</li>
+            <li>Finish a homemade pasta dish with fresh herbs just before serving.</li>
+        </ul>
+
+        <div class="article-tip">
+            <strong>A Gentle Kitchen Tip</strong>
+            <p>
+                Add delicate herbs gradually and taste as you go. Their purpose
+                is to complement the other ingredients, not overwhelm them.
+            </p>
+        </div>
+
+        <p>
+            These small habits make herbs feel less like a special ingredient
+            reserved for particular recipes and more like an everyday kitchen
+            essential.
+        </p>
+
+    </section>
+
+    <!-- MID-ARTICLE CTA -->
+
+    <div class="article-cta">
+
+        <div class="cta-label">A Little More Inspiration</div>
+
+        <h2>Make Everyday Meals Feel Special</h2>
+
+        <p>
+            Explore thoughtful food ideas, comforting kitchen rituals, and
+            simple inspiration for creating meals worth slowing down for.
+        </p>
+
+        <a
+            href="food.html"
+            class="cta-button"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Explore More Food Stories
+        </a>
+
+    </div>
+
+    <!-- SECTION 03 -->
+
+    <section class="article-section">
+
+        <span class="section-number">03 — PAIRING HERBS WITH INGREDIENTS</span>
+
+        <h2>Finding Combinations That Feel Natural</h2>
+
+        <p>
+            Pairing herbs with other ingredients becomes easier when you think
+            about their overall character. Fresh, delicate herbs often work
+            well with light ingredients, while stronger varieties can bring
+            balance to richer or more substantial dishes.
+        </p>
+
+        <p>
+            Basil and tomatoes are a familiar combination because their
+            freshness and gentle sweetness complement one another. Rosemary
+            works naturally with potatoes and roasted vegetables, while mint
+            can bring a refreshing contrast to fruit or creamy yogurt.
+        </p>
+
+        <h3>Creating Balanced Pairings</h3>
+
+        <p>
+            Begin with the main ingredient of your meal. Consider whether it
+            needs freshness, fragrance, or a deeper herbal note. Then choose
+            one herb that supports that quality.
+        </p>
+
+        <div class="article-tip">
+            <strong>Keep the Combination Simple</strong>
+            <p>
+                Using one or two complementary herbs often creates a clearer
+                flavor than combining several varieties at once.
+            </p>
+        </div>
+
+        <p>
+            Over time, you will begin to recognize combinations that suit your
+            cooking style. This makes experimenting feel natural rather than
+            complicated.
+        </p>
+
+    </section>
+
+    <!-- SECTION 04 -->
+
+    <section class="article-section">
+
+        <span class="section-number">04 — KEEPING HERBS FRESH</span>
+
+        <h2>Making the Most of What You Bring Home</h2>
+
+        <p>
+            Fresh herbs are delicate, so thoughtful storage can help preserve
+            their fragrance and appearance. The best approach depends on the
+            variety, but a few simple habits can make a noticeable difference.
+        </p>
+
+        <p>
+            Begin by removing any damaged leaves and checking that the herbs
+            are clean. Avoid storing them while excessively wet, as trapped
+            moisture can affect their freshness.
+        </p>
+
+        <h3>Simple Storage Habits</h3>
+
+        <ul class="quick-list">
+            <li>Keep tender herbs such as parsley and coriander in the refrigerator.</li>
+            <li>Store herbs loosely rather than pressing them into a crowded container.</li>
+            <li>Use a clean container and a suitable covering to protect delicate leaves.</li>
+            <li>Keep stronger, woody herbs such as rosemary and thyme refrigerated.</li>
+            <li>Check stored herbs regularly and remove any leaves that have deteriorated.</li>
+        </ul>
+
+        <p>
+            If you grow herbs at home, harvesting small amounts when needed can
+            make everyday cooking especially enjoyable. A windowsill or a
+            modest outdoor space may be enough for a few familiar varieties,
+            depending on the available light and growing conditions.
+        </p>
+
+    </section>
+
+    <!-- SECTION 05 -->
+
+    <section class="article-section">
+
+        <span class="section-number">05 — BUILDING A SIMPLE HERB ROUTINE</span>
+
+        <h2>A More Thoughtful Way to Cook</h2>
+
+        <p>
+            You do not need an extensive collection of ingredients to make
+            herbs part of your routine. A small selection, used consistently,
+            can offer plenty of variety.
+        </p>
+
+        <p>
+            Consider choosing herbs that match the meals you prepare most
+            often. If soups and roasted vegetables appear regularly on your
+            table, thyme and rosemary may be useful choices. If you enjoy
+            salads, pasta, or lighter meals, basil and parsley might be a
+            better starting point.
+        </p>
+
+        <p>
+            Keeping herbs visible and accessible can also encourage you to
+            use them before they are forgotten in the refrigerator. A little
+            planning at the beginning of the week helps make the habit easier.
+        </p>
+
+        <div class="article-tip">
+            <strong>Make It Your Own</strong>
+            <p>
+                Choose herbs according to your own cooking traditions,
+                favorite ingredients, and seasonal availability. There is no
+                single collection that every kitchen needs.
+            </p>
+        </div>
+
+    </section>
+
+    <!-- CLOSING -->
+
+    <div class="article-closing">
+
+        <span class="section-number">A FINAL THOUGHT</span>
+
+        <h2 style="
+            color: var(--dark);
+            font-family: 'DM Serif Display', serif;
+            font-size: 29px;
+            font-weight: 400;
+            margin-bottom: 18px;
+        ">
+            The Beauty of a Fresh Finish
+        </h2>
+
+        <p>
+            Fresh herbs remind us that thoughtful cooking does not always
+            require more ingredients or complicated preparation. Sometimes,
+            the smallest addition can bring a familiar meal into a new light.
+        </p>
+
+        <p>
+            Whether it is a few basil leaves over a simple pasta dish or a
+            little parsley stirred into a warm soup, these everyday details
+            make the kitchen feel more personal and inviting.
+        </p>
+
+        <p>
+            Start with what you enjoy, experiment at your own pace, and let
+            fresh herbs become a natural part of the meals you create.
+        </p>
+
+        <a href="food.html" class="back-link">
+            ← Back to Food & Kitchen
+        </a>
+
+    </div>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="header.js"></script>
+<script src="footer.js"></script>
+
+</body>
+</html>

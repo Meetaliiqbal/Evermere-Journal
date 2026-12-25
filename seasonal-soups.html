@@ -1,0 +1,704 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>The Beauty of Seasonal Soups — Evermere Journal</title>
+
+<meta name="description" content="Explore the comfort of seasonal soups, from fresh spring vegetables to hearty winter bowls, with thoughtful ingredients and simple cooking ideas.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --dark: #34332E;
+    --soft-dark: #55524B;
+    --paper: #FBFAF7;
+    --cream: #F4F1EA;
+    --sage: #7D8174;
+    --clay: #9B806B;
+    --body: #706D66;
+    --muted: #9A968E;
+    --line: rgba(52,51,46,.11);
+    --max: 760px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--paper);
+    color: var(--body);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+}
+
+.article-hero {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 95px 24px 55px;
+    text-align: center;
+}
+
+.article-category {
+    display: inline-block;
+    color: var(--sage);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+.article-hero h1 {
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(38px, 6vw, 57px);
+    font-weight: 400;
+    line-height: 1.17;
+    max-width: 760px;
+    margin: 0 auto 22px;
+}
+
+.article-intro {
+    max-width: 620px;
+    margin: 0 auto;
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--body);
+}
+
+.article-meta {
+    margin-top: 28px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+.article-divider {
+    width: 45px;
+    height: 1px;
+    background: var(--clay);
+    margin: 35px auto 0;
+}
+
+.article-wrap {
+    max-width: var(--max);
+    margin: 0 auto;
+    padding: 20px 24px 90px;
+}
+
+.article-lead {
+    color: var(--soft-dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    line-height: 1.65;
+    margin-bottom: 45px;
+}
+
+.article-section {
+    margin-bottom: 43px;
+}
+
+.section-number {
+    display: block;
+    color: var(--clay);
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.article-section h2 {
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 29px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 18px;
+}
+
+.article-section h3 {
+    color: var(--soft-dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin: 25px 0 10px;
+}
+
+.article-section p {
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 17px;
+}
+
+.quick-list {
+    list-style: none;
+    margin: 20px 0 25px;
+}
+
+.quick-list li {
+    position: relative;
+    padding: 11px 0 11px 24px;
+    border-bottom: 1px solid var(--line);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.quick-list li::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--clay);
+}
+
+.article-tip {
+    background: var(--cream);
+    border-left: 2px solid var(--sage);
+    padding: 22px 25px;
+    margin: 27px 0;
+}
+
+.article-tip strong {
+    display: block;
+    color: var(--dark);
+    font-family: 'DM Serif Display', serif;
+    font-size: 19px;
+    font-weight: 400;
+    margin-bottom: 7px;
+}
+
+.article-tip p {
+    margin: 0;
+    font-size: 13px;
+}
+
+.article-cta {
+    background: var(--dark);
+    padding: 38px 32px;
+    margin: 48px 0;
+    text-align: center;
+}
+
+.article-cta .cta-label {
+    color: #C6B5A3;
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 13px;
+}
+
+.article-cta h2 {
+    color: #FBFAF7;
+    font-family: 'DM Serif Display', serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.35;
+    margin-bottom: 12px;
+}
+
+.article-cta p {
+    max-width: 470px;
+    margin: 0 auto 23px;
+    color: rgba(251,250,247,.72);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.cta-button {
+    display: inline-block;
+    background: #F4F1EA;
+    color: var(--dark);
+    text-decoration: none;
+    padding: 13px 24px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.1px;
+    text-transform: uppercase;
+    transition: background .25s ease;
+}
+
+.cta-button:hover {
+    background: #DED6C9;
+}
+
+.article-closing {
+    border-top: 1px solid var(--line);
+    padding-top: 30px;
+    margin-top: 50px;
+}
+
+.article-closing p {
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 18px;
+}
+
+.back-link {
+    display: inline-block;
+    margin-top: 25px;
+    color: var(--sage);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.back-link:hover {
+    color: var(--clay);
+}
+
+/* Adsterra Banner */
+
+.adsterra-banner {
+    width: 100%;
+    min-height: 90px;
+    margin: 35px auto 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.adsterra-banner iframe {
+    max-width: 100%;
+    border: 0;
+}
+
+.adsterra-mobile {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .article-hero {
+        padding: 70px 22px 40px;
+    }
+
+    .article-hero h1 {
+        font-size: 39px;
+    }
+
+    .article-intro {
+        font-size: 14px;
+    }
+
+    .article-wrap {
+        padding: 15px 22px 65px;
+    }
+
+    .article-lead {
+        font-size: 20px;
+    }
+
+    .article-section h2 {
+        font-size: 26px;
+    }
+
+    .article-cta {
+        padding: 32px 22px;
+    }
+
+    .article-cta h2 {
+        font-size: 25px;
+    }
+
+    .adsterra-desktop {
+        display: none;
+    }
+
+    .adsterra-mobile {
+        display: flex;
+        min-height: 50px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<header class="article-hero">
+
+    <span class="article-category">Food & Kitchen</span>
+
+    <h1>The Beauty of Seasonal Soups</h1>
+
+    <p class="article-intro">
+        Discover the simple pleasure of cooking with seasonal ingredients
+        and turning fresh vegetables, herbs, and comforting flavors into
+        nourishing bowls for every time of year.
+    </p>
+
+    <div class="article-meta">
+        Evermere Journal &nbsp; · &nbsp; Food & Everyday Living
+    </div>
+
+    <div class="article-divider"></div>
+
+</header>
+
+<main class="article-wrap">
+
+    <p class="article-lead">
+        Few dishes feel as welcoming as a bowl of homemade soup. Warm,
+        adaptable, and full of possibility, soup offers a beautiful way
+        to celebrate the ingredients each season brings.
+    </p>
+
+    <p>
+        As the months change, so does the produce available in the kitchen.
+        Spring brings tender greens and delicate vegetables, summer offers
+        tomatoes and bright garden flavors, while autumn and winter invite
+        deeper, more comforting ingredients.
+    </p>
+
+    <p>
+        Seasonal soup-making is not about following complicated recipes.
+        It is about noticing what is fresh, combining ingredients thoughtfully,
+        and allowing their natural flavors to take the lead.
+    </p>
+
+    <!-- Adsterra Mobile Banner -->
+
+    <div class="adsterra-banner adsterra-mobile">
+        <script>
+        atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+        };
+        </script>
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+    </div>
+
+    <!-- Adsterra Desktop Banner -->
+
+    <div class="adsterra-banner adsterra-desktop">
+        <script>
+        atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+        };
+        </script>
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+    </div>
+
+    <!-- SECTION 01 -->
+
+    <section class="article-section">
+
+        <span class="section-number">01 — COOKING WITH THE SEASONS</span>
+
+        <h2>Let the Ingredients Set the Direction</h2>
+
+        <p>
+            A good seasonal soup often begins with a simple visit to the
+            market or a look through the vegetables already available at home.
+            Instead of choosing a recipe first, consider which ingredients
+            are fresh and build the meal around them.
+        </p>
+
+        <p>
+            During spring, leafy greens, peas, carrots, and fresh herbs can
+            create lighter soups with gentle flavors. Summer is a natural
+            time for tomato-based bowls, sweet corn, and vegetable combinations
+            that feel bright and uncomplicated.
+        </p>
+
+        <p>
+            As the weather becomes cooler, pumpkins, squash, potatoes, and
+            root vegetables offer a deeper character. These ingredients can
+            be simmered until tender and blended into smooth, comforting soups.
+        </p>
+
+        <h3>Ideas for Every Season</h3>
+
+        <ul class="quick-list">
+            <li><strong>Spring:</strong> Peas, spinach, carrots, and fresh parsley.</li>
+            <li><strong>Summer:</strong> Tomatoes, sweet corn, zucchini, and basil.</li>
+            <li><strong>Autumn:</strong> Pumpkin, squash, carrots, and thyme.</li>
+            <li><strong>Winter:</strong> Potatoes, lentils, beans, and hearty greens.</li>
+        </ul>
+
+        <p>
+            These combinations are starting points rather than fixed rules.
+            Seasonal availability varies by region, so the most useful
+            ingredient is often simply what looks fresh where you shop.
+        </p>
+
+    </section>
+
+    <!-- SECTION 02 -->
+
+    <section class="article-section">
+
+        <span class="section-number">02 — BUILDING A BEAUTIFUL BOWL</span>
+
+        <h2>Simple Ingredients, Layers of Flavor</h2>
+
+        <p>
+            A satisfying soup does not need a long ingredient list. A few
+            carefully chosen vegetables, a flavorful base, and the right
+            finishing touches can create a dish that feels complete.
+        </p>
+
+        <p>
+            Begin with ingredients such as onion, garlic, or leek to establish
+            a gentle foundation. Add vegetables suited to the recipe, followed
+            by stock or water. Allow everything to simmer until the ingredients
+            become tender and their flavors come together.
+        </p>
+
+        <h3>Elements of a Well-Balanced Soup</h3>
+
+        <ul class="quick-list">
+            <li><strong>Aromatic base:</strong> Onion, garlic, leek, or celery.</li>
+            <li><strong>Seasonal vegetables:</strong> Choose produce that works well together.</li>
+            <li><strong>Liquid:</strong> Vegetable stock, suitable broth, or water.</li>
+            <li><strong>Herbs and seasoning:</strong> Add fragrance and bring the ingredients together.</li>
+            <li><strong>Finishing touch:</strong> A little yogurt, fresh herbs, or toasted bread.</li>
+        </ul>
+
+        <div class="article-tip">
+            <strong>Give the Soup Time</strong>
+            <p>
+                A gentle simmer allows ingredients to soften and flavors
+                to develop. Keep an eye on the texture so vegetables do
+                not become unnecessarily overcooked.
+            </p>
+        </div>
+
+        <p>
+            Texture also plays an important role. Some soups are lovely when
+            completely smooth, while others are more interesting with visible
+            pieces of vegetables, beans, or grains.
+        </p>
+
+    </section>
+
+    <!-- MID-ARTICLE CTA -->
+
+    <div class="article-cta">
+
+        <div class="cta-label">More From the Kitchen</div>
+
+        <h2>Discover New Ideas for Everyday Cooking</h2>
+
+        <p>
+            Find more thoughtful recipes, seasonal inspiration, and simple
+            kitchen ideas to make ordinary meals feel a little more special.
+        </p>
+
+        <a
+            href="food.html"
+            class="cta-button"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+            Explore the Food Journal
+        </a>
+
+    </div>
+
+    <!-- SECTION 03 -->
+
+    <section class="article-section">
+
+        <span class="section-number">03 — SMOOTH, CHUNKY, OR SOMEWHERE BETWEEN</span>
+
+        <h2>Choosing the Texture That Suits the Ingredients</h2>
+
+        <p>
+            One of the pleasures of homemade soup is the freedom to choose
+            its texture. The same group of vegetables can produce very
+            different results depending on how they are prepared.
+        </p>
+
+        <p>
+            Blended soups create a smooth and cohesive finish. Pumpkin,
+            carrots, and squash are especially suited to this style because
+            they soften into a naturally creamy consistency when cooked
+            and blended.
+        </p>
+
+        <p>
+            Chunky soups offer a more rustic experience. Keeping vegetables
+            whole or adding beans and grains creates a variety of textures
+            in every spoonful.
+        </p>
+
+        <h3>Three Approaches to Try</h3>
+
+        <ul class="quick-list">
+            <li><strong>Blended:</strong> Smooth vegetable soups with a gentle finish.</li>
+            <li><strong>Rustic:</strong> Visible pieces of vegetables and herbs.</li>
+            <li><strong>Mixed texture:</strong> Blend part of the soup and leave the rest whole.</li>
+        </ul>
+
+        <p>
+            A mixed texture can be especially useful when you want a thicker
+            soup without losing the character of its ingredients. Simply
+            blend a portion and return it to the pot.
+        </p>
+
+    </section>
+
+    <!-- SECTION 04 -->
+
+    <section class="article-section">
+
+        <span class="section-number">04 — HERBS, SPICES, AND FINISHING TOUCHES</span>
+
+        <h2>The Small Details That Complete a Soup</h2>
+
+        <p>
+            Once the main ingredients are cooked, herbs and seasonings can
+            help bring everything into balance. Their role is to support
+            the vegetables rather than hide their natural flavors.
+        </p>
+
+        <p>
+            Thyme pairs naturally with earthy vegetables, basil works
+            beautifully with tomato-based soups, and parsley offers a fresh
+            finish to many different combinations. A little black pepper
+            or a gentle amount of spice can add further depth.
+        </p>
+
+        <h3>Simple Finishing Ideas</h3>
+
+        <ul class="quick-list">
+            <li>Fresh parsley for a clean, herbal finish.</li>
+            <li>Toasted bread for a little crunch alongside the soup.</li>
+            <li>A spoonful of plain yogurt for a cool, creamy contrast.</li>
+            <li>Freshly ground black pepper for gentle warmth.</li>
+            <li>A few basil leaves for tomato and vegetable soups.</li>
+        </ul>
+
+        <div class="article-tip">
+            <strong>Finish Just Before Serving</strong>
+            <p>
+                Delicate herbs are often most fragrant when added near
+                the end. This helps preserve their fresh character.
+            </p>
+        </div>
+
+        <p>
+            Small finishing details can make a simple homemade soup feel
+            carefully prepared without adding unnecessary complexity.
+        </p>
+
+    </section>
+
+    <!-- SECTION 05 -->
+
+    <section class="article-section">
+
+        <span class="section-number">05 — MAKING SOUP PART OF YOUR ROUTINE</span>
+
+        <h2>A Practical Habit for the Home Kitchen</h2>
+
+        <p>
+            Soup can be a useful part of everyday meal planning because
+            it adapts easily to the ingredients already available. A few
+            vegetables, some beans or lentils, and a suitable cooking
+            liquid can become the foundation of many different recipes.
+        </p>
+
+        <p>
+            Preparing a pot when you have a little extra time can also make
+            later meals easier. Once cooled and stored appropriately,
+            many soups can be refrigerated or frozen in suitable containers
+            for another day.
+        </p>
+
+        <h3>Thoughtful Preparation Habits</h3>
+
+        <ul class="quick-list">
+            <li>Check which vegetables need to be used first.</li>
+            <li>Prepare and organize ingredients before beginning.</li>
+            <li>Choose a pot that allows the ingredients to simmer comfortably.</li>
+            <li>Season gradually and taste as the soup develops.</li>
+            <li>Cool and store leftovers safely in suitable containers.</li>
+        </ul>
+
+        <p>
+            Keeping a few flexible soup ideas in mind can make cooking feel
+            less repetitive. The ingredients may change with the seasons,
+            but the basic approach remains simple.
+        </p>
+
+    </section>
+
+    <!-- CLOSING -->
+
+    <div class="article-closing">
+
+        <span class="section-number">A FINAL THOUGHT</span>
+
+        <h2 style="
+            color: var(--dark);
+            font-family: 'DM Serif Display', serif;
+            font-size: 29px;
+            font-weight: 400;
+            margin-bottom: 18px;
+        ">
+            A Season in Every Spoonful
+        </h2>
+
+        <p>
+            Seasonal soups offer a gentle reminder that good cooking often
+            begins with paying attention. The vegetables available, the
+            weather outside, and the ingredients already in the kitchen
+            can all inspire a comforting meal.
+        </p>
+
+        <p>
+            There is no need to make every bowl elaborate. A simple
+            combination, prepared with care and finished thoughtfully,
+            can be just as memorable as a more complicated recipe.
+        </p>
+
+        <p>
+            Let the seasons guide your choices, keep your favorite
+            ingredients close, and enjoy the quiet pleasure of a
+            homemade bowl of soup.
+        </p>
+
+        <a href="food.html" class="back-link">
+            ← Back to Food & Kitchen
+        </a>
+
+    </div>
+
+</main>
+
+<div id="footer"></div>
+
+<script src="header.js"></script>
+<script src="footer.js"></script>
+
+</body>
+</html>

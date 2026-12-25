@@ -1,0 +1,684 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
+
+<meta name="description" content="Discover the art of homemade pasta, simple ingredients, thoughtful preparation, and comforting ways to bring fresh pasta to your table.">
+
+<meta name="theme-color" content="#F4F1EA">
+
+<title>The Art of Homemade Pasta — Evermere Journal</title>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%2334332E'/%3E%3Cpath d='M68 17C49 21 34 33 30 50c-4 17 4 28 18 34 1-16 7-30 20-42-8 11-12 22-12 37 14-7 22-19 22-37 0-10-3-19-10-25z' fill='%23E5E3D9'/%3E%3C/svg%3E">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root {
+--dark:#34332E;
+--soft-dark:#55524B;
+--paper:#FBFAF7;
+--cream:#F4F1EA;
+--sage:#7D8174;
+--clay:#9B806B;
+--body:#706D66;
+--muted:#9A968E;
+--line:rgba(52,51,46,.11);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+html{scroll-behavior:smooth}
+
+body{
+background:var(--paper);
+color:var(--dark);
+font-family:"DM Sans",Arial,sans-serif;
+-webkit-font-smoothing:antialiased;
+overflow-x:hidden;
+}
+
+a{color:inherit;text-decoration:none}
+
+.article-hero{
+background:var(--cream);
+border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+width:min(1000px,calc(100% - 40px));
+margin:auto;
+padding:95px 0 85px;
+text-align:center;
+}
+
+.article-category{
+display:inline-flex;
+align-items:center;
+gap:10px;
+margin-bottom:24px;
+color:var(--clay);
+font-size:8px;
+font-weight:600;
+letter-spacing:3px;
+text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+content:"";
+width:25px;
+height:1px;
+background:var(--clay);
+}
+
+.article-hero h1{
+max-width:850px;
+margin:auto;
+font-family:"DM Serif Display",Georgia,serif;
+font-size:clamp(48px,6.5vw,78px);
+font-weight:400;
+line-height:1;
+letter-spacing:-1.5px;
+}
+
+.article-intro{
+max-width:650px;
+margin:25px auto 0;
+color:var(--body);
+font-size:14px;
+line-height:1.9;
+}
+
+.article-meta{
+display:flex;
+justify-content:center;
+gap:18px;
+margin-top:28px;
+color:var(--muted);
+font-size:9px;
+letter-spacing:1px;
+text-transform:uppercase;
+}
+
+.article-meta span{
+display:flex;
+align-items:center;
+gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+content:"•";
+color:var(--clay);
+}
+
+.article-wrap{
+width:min(760px,calc(100% - 40px));
+margin:auto;
+padding:75px 0 100px;
+}
+
+.article-body{
+color:var(--body);
+font-size:15px;
+line-height:2;
+}
+
+.article-body p{margin-bottom:27px}
+
+.article-body .lead{
+color:var(--soft-dark);
+font-family:"DM Serif Display",Georgia,serif;
+font-size:25px;
+line-height:1.55;
+margin-bottom:38px;
+}
+
+.article-body h2{
+margin:55px 0 20px;
+color:var(--dark);
+font-family:"DM Serif Display",Georgia,serif;
+font-size:36px;
+font-weight:400;
+line-height:1.15;
+}
+
+.article-body h3{
+margin:38px 0 13px;
+color:var(--dark);
+font-size:15px;
+font-weight:600;
+}
+
+.article-body ul{margin:0 0 30px 20px}
+.article-body li{margin-bottom:10px;padding-left:5px}
+
+.quick-list{
+margin:38px 0 45px;
+padding:30px 32px;
+background:var(--cream);
+border:1px solid var(--line);
+}
+
+.quick-list-title{
+margin-bottom:18px;
+color:var(--dark);
+font-size:9px;
+font-weight:600;
+letter-spacing:2.5px;
+text-transform:uppercase;
+}
+
+.quick-list ul{margin:0 0 0 17px}
+
+.quick-list li{
+color:var(--body);
+font-size:12px;
+line-height:1.8;
+}
+
+.article-tip{
+position:relative;
+margin:48px 0;
+padding:35px 38px 35px 45px;
+background:#F0EEE7;
+border-left:3px solid var(--sage);
+}
+
+.article-tip::before{
+content:"“";
+position:absolute;
+left:14px;
+top:20px;
+color:rgba(125,129,116,.45);
+font-family:Georgia,serif;
+font-size:40px;
+}
+
+.article-tip p{
+margin:0;
+color:var(--soft-dark);
+font-family:"DM Serif Display",Georgia,serif;
+font-size:20px;
+line-height:1.5;
+}
+
+.article-cta{
+position:relative;
+overflow:hidden;
+margin:42px 0 58px;
+padding:48px 45px;
+background:#34332E;
+color:#F7F4EC;
+text-align:center;
+}
+
+.article-cta::before{
+content:"";
+position:absolute;
+width:220px;
+height:220px;
+right:-70px;
+top:-100px;
+border:1px solid rgba(255,255,255,.12);
+border-radius:50%;
+}
+
+.article-cta::after{
+content:"";
+position:absolute;
+width:140px;
+height:140px;
+left:-55px;
+bottom:-70px;
+border:1px solid rgba(255,255,255,.08);
+border-radius:50%;
+}
+
+.cta-label{
+position:relative;
+z-index:2;
+margin-bottom:13px;
+color:#B7B9AA;
+font-size:8px;
+font-weight:600;
+letter-spacing:2.5px;
+text-transform:uppercase;
+}
+
+.article-cta h2{
+position:relative;
+z-index:2;
+max-width:600px;
+margin:auto;
+color:#F7F4EC;
+font-family:"DM Serif Display",Georgia,serif;
+font-size:clamp(30px,4vw,43px);
+font-weight:400;
+line-height:1.15;
+}
+
+.article-cta p{
+position:relative;
+z-index:2;
+max-width:530px;
+margin:15px auto 25px;
+color:#C6C4BC;
+font-size:11px;
+line-height:1.8;
+}
+
+.cta-button{
+position:relative;
+z-index:2;
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:10px;
+min-height:45px;
+padding:0 25px;
+background:#F2EFE7;
+color:#34332E;
+font-size:8px;
+font-weight:600;
+letter-spacing:1.8px;
+text-transform:uppercase;
+transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+transform:translateY(-2px);
+background:#FFFFFF;
+}
+
+.cta-button span{font-size:14px;line-height:1}
+
+.back-link{
+display:flex;
+justify-content:center;
+margin-top:55px;
+}
+
+.back-link a{
+color:var(--sage);
+font-size:8px;
+font-weight:600;
+letter-spacing:2px;
+text-transform:uppercase;
+}
+
+.back-link a:hover{color:var(--dark)}
+
+.adsterra-banner{
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:30px 0;
+overflow:hidden;
+}
+
+.adsterra-mobile{display:none}
+.adsterra-desktop{display:flex}
+
+@media(max-width:650px){
+.adsterra-desktop{display:none}
+.adsterra-mobile{display:flex}
+}
+
+@media(max-width:600px){
+
+.article-hero-inner{
+width:calc(100% - 30px);
+padding:65px 0 58px;
+}
+
+.article-category{margin-bottom:19px}
+
+.article-hero h1{
+font-size:48px;
+line-height:1.02;
+letter-spacing:-1px;
+}
+
+.article-intro{
+margin-top:20px;
+font-size:12.5px;
+line-height:1.8;
+}
+
+.article-meta{
+flex-wrap:wrap;
+gap:8px 14px;
+margin-top:22px;
+font-size:8px;
+}
+
+.article-meta span:not(:last-child)::after{
+margin-left:2px;
+}
+
+.article-wrap{
+width:calc(100% - 30px);
+padding:55px 0 75px;
+}
+
+.article-body{font-size:13px;line-height:1.9}
+
+.article-body .lead{font-size:22px;line-height:1.5}
+
+.article-body h2{margin-top:45px;font-size:32px}
+
+.quick-list{padding:25px 22px}
+.quick-list li{font-size:11.5px}
+
+.article-tip{padding:28px 24px 28px 40px}
+.article-tip p{font-size:18px}
+
+.article-cta{
+margin:38px 0 48px;
+padding:40px 22px;
+}
+
+.article-cta h2{font-size:31px}
+.article-cta p{font-size:10.5px}
+.cta-button{width:100%}
+
+}
+
+@media(max-width:375px){
+
+.article-hero h1{font-size:43px}
+
+.article-wrap,
+.article-hero-inner{
+width:calc(100% - 26px);
+}
+
+}
+
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+.cta-button{transition:none}
+}
+</style>
+</head>
+
+<body>
+
+<div id="header"></div>
+
+<header class="article-hero">
+<div class="article-hero-inner">
+
+<div class="article-category">Food &amp; Kitchen</div>
+
+<h1>The Art of Homemade Pasta</h1>
+
+<p class="article-intro">
+Discover the simple pleasures of making fresh pasta,
+from choosing a few ingredients to shaping a meal by hand.
+</p>
+
+<div class="article-meta">
+<span>Food</span>
+<span>6 min read</span>
+<span>Evermere Journal</span>
+</div>
+
+</div>
+</header>
+
+<main>
+<div class="article-wrap">
+<article class="article-body">
+
+<p class="lead">
+There is something quietly satisfying about making
+pasta from scratch. A few familiar ingredients,
+a little patience, and the simple movement of
+working dough can turn an ordinary meal into
+a thoughtful kitchen ritual.
+</p>
+
+<p>
+Homemade pasta does not need to be reserved for
+special occasions. It can be an enjoyable way to
+slow down, explore familiar ingredients, and bring
+something freshly prepared to the table.
+</p>
+
+<p>
+The process is more approachable than it may first
+appear. With a little practice, simple tools and
+a dependable method, fresh pasta can become a
+welcome part of home cooking.
+</p>
+
+<style>
+.adsterra-banner {
+width:100%;
+display:flex;
+justify-content:center;
+align-items:center;
+margin:30px 0;
+overflow:hidden;
+}
+.adsterra-mobile{display:none}
+.adsterra-desktop{display:flex}
+@media(max-width:650px){
+.adsterra-desktop{display:none}
+.adsterra-mobile{display:flex}
+}
+</style>
+
+<div class="adsterra-banner adsterra-mobile">
+<script>
+atOptions = {
+'key' : '5e7389eec83e9ea26406ae54b19b129f',
+'format' : 'iframe',
+'height' : 50,
+'width' : 320,
+'params' : {}
+};
+</script>
+<script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+</div>
+
+<div class="adsterra-banner adsterra-desktop">
+<script>
+atOptions = {
+'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+'format' : 'iframe',
+'height' : 90,
+'width' : 728,
+'params' : {}
+};
+</script>
+<script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+</div>
+
+<h2>Begin with a few simple ingredients</h2>
+
+<p>
+Traditional pasta dough is often made with flour
+and eggs, although different styles use different
+combinations. The beauty of a simple recipe is that
+each ingredient has a clear purpose.
+</p>
+
+<div class="quick-list">
+
+<div class="quick-list-title">A simple pasta foundation</div>
+
+<ul>
+<li>Flour for structure and texture</li>
+<li>Eggs for richness and moisture in egg pasta</li>
+<li>A clean work surface for mixing and kneading</li>
+<li>A little extra flour for dusting and shaping</li>
+<li>Your favourite sauce and fresh finishing ingredients</li>
+</ul>
+
+</div>
+
+<h2>1. Bring the dough together</h2>
+
+<p>
+Start by placing the flour on a clean work surface
+and making a small well in the centre. Add the eggs
+and gradually bring the flour into the mixture
+until a rough dough begins to form.
+</p>
+
+<p>
+The dough should feel cohesive rather than overly
+sticky or dry. Different flours absorb moisture
+differently, so small adjustments may be needed
+as you work.
+</p>
+
+<h3>Give the dough time to rest</h3>
+
+<p>
+Once the dough comes together, knead it until
+it becomes smoother and more elastic. Cover it
+and allow it to rest. This gives the flour time
+to hydrate and makes rolling easier.
+</p>
+
+<aside class="article-cta">
+
+<div class="cta-label">A Thoughtful Kitchen</div>
+
+<h2>Find new inspiration for your everyday table.</h2>
+
+<p>
+Explore more food ideas, comforting recipes,
+and simple kitchen inspiration for meals worth
+sharing with the people around you.
+</p>
+
+<a href="food.html"
+class="cta-button"
+target="_blank"
+rel="noopener noreferrer"
+referrerpolicy="no-referrer">
+Explore More Food Stories <span>→</span>
+</a>
+
+</aside>
+
+<h2>2. Shape pasta by hand</h2>
+
+<p>
+Fresh pasta can take many forms. A simple approach
+is to roll the rested dough into a thin sheet and
+cut it into ribbons. A rolling pin and a sharp knife
+are enough to get started.
+</p>
+
+<p>
+Keep the pieces lightly dusted with flour so they
+do not stick together. Try to make the strips
+reasonably even, allowing them to cook at a
+similar pace.
+</p>
+
+<h3>Explore different shapes</h3>
+
+<p>
+Wide ribbons, narrow strips, and small hand-shaped
+pieces each bring a slightly different character
+to a meal. There is no need to make every piece
+perfect. The handmade quality is part of the charm.
+</p>
+
+<h2>3. Choose a sauce that complements the pasta</h2>
+
+<p>
+Fresh pasta pairs beautifully with simple sauces.
+A light tomato sauce, olive oil with garlic,
+or a little butter and fresh herbs can allow
+the pasta itself to remain the focus.
+</p>
+
+<p>
+For a richer meal, consider a gentle cream sauce
+or a vegetable-based preparation. The best choice
+is often the one that uses ingredients already
+available in your kitchen.
+</p>
+
+<div class="article-tip">
+<p>
+A thoughtful sauce does not need many ingredients.
+A few well-chosen flavours can make a fresh pasta
+dish feel complete.
+</p>
+</div>
+
+<h2>4. Cook and serve with care</h2>
+
+<p>
+Fresh pasta generally cooks more quickly than
+dried pasta, so keep an eye on its texture as
+it cooks. Taste a piece to decide when it is
+ready, then combine it with the sauce.
+</p>
+
+<p>
+A little reserved cooking water can help bring
+the sauce and pasta together. Finish with herbs,
+a touch of olive oil, or grated cheese if desired.
+</p>
+
+<h2>5. Make pasta preparation your own</h2>
+
+<p>
+Once you become comfortable with the basic process,
+you can explore different flours, shapes, fillings,
+and sauces. Each variation offers a new way to
+enjoy the same simple kitchen tradition.
+</p>
+
+<p>
+You might prepare a larger batch for a shared meal
+or make a smaller portion as a quiet weekend
+project. The process can be adapted to the time
+and ingredients you have available.
+</p>
+
+<h2>The pleasure of making something by hand</h2>
+
+<p>
+Homemade pasta is about more than the finished
+dish. It is also about the time spent preparing
+it, the familiar ingredients, and the satisfaction
+of creating something from scratch.
+</p>
+
+<p>
+Keep the method simple, allow yourself room to
+learn, and enjoy the small details along the way.
+A freshly prepared pasta meal can make an ordinary
+evening feel a little more considered.
+</p>
+
+<div class="back-link">
+<a href="food.html">← Back to Food</a>
+</div>
+
+</article>
+</div>
+</main>
+
+<div id="footer"></div>
+
+<script src="header.js"></script>
+<script src="footer.js"></script>
+
+</body>
+</html>
