@@ -1,1183 +1,1092 @@
-<!DOCTYPE html>
 
+<!DOCTYPE html>
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="referrer" content="no-referrer">
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="referrer" content="no-referrer">
 
 <meta
 name="description"
 content="Explore thoughtful fashion stories, timeless style ideas, seasonal wardrobe inspiration, effortless outfits, and modern personal style with Evermere Journal."
-
 >
 
-  <meta name="theme-color" content="#F3F0EC">
+<meta name="theme-color" content="#F3F0EC">
 
-  <title>Fashion — Evermere Journal</title>
+<title>Fashion — Evermere Journal</title>
 
-  <link
-    rel="icon"
-    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%23252725'/%3E%3Cpath d='M68 17C49 21 34 33 30 50c-4 17 4 28 18 34 1-16 7-30 20-42-8 11-12 22-12 37 14-7 22-19 22-37 0-10-3-19-10-25z' fill='%23e5e5dc'/%3E%3C/svg%3E"
-  >
+<link
+rel="icon"
+href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='25' fill='%23252725'/%3E%3Cpath d='M68 17C49 21 34 33 30 50c-4 17 4 28 18 34 1-16 7-30 20-42-8 11-12 22-12 37 14-7 22-19 22-37 0-10-3-19-10-25z' fill='%23e5e5dc'/%3E%3C/svg%3E"
+>
 
-  <style>
+<style>
 
-    @import url(
-      'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap'
-    );
+@import url(
+'https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap'
+);
 
 
-    /* =====================================================
-       ROOT
-    ===================================================== */
+/* =====================================================
+   ROOT
+===================================================== */
 
-    :root {
+:root{
 
-      --dark: #302D2A;
-      --soft-dark: #504B47;
+  --dark:#302D2A;
+  --soft-dark:#504B47;
 
-      --ivory: #F3F0EC;
-      --paper: #FBFAF8;
+  --ivory:#F3F0EC;
+  --paper:#FBFAF8;
 
-      --clay: #8B7668;
-      --dust: #A99B90;
+  --clay:#8B7668;
+  --dust:#A99B90;
 
-      --body: #756F6A;
-      --muted: #9A9691;
+  --body:#756F6A;
+  --muted:#9A9691;
 
-      --linen: #D9D1C8;
+  --linen:#D9D1C8;
 
-      --line: rgba(48,45,42,.11);
+  --line:rgba(48,45,42,.11);
 
-    }
+}
 
 
-    /* =====================================================
-       RESET
-    ===================================================== */
+/* =====================================================
+   RESET
+===================================================== */
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+*{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
 
+html{
+  scroll-behavior:smooth;
+}
 
-    html {
-      scroll-behavior: smooth;
-    }
+body{
 
+  background:var(--paper);
 
-    body {
+  color:var(--dark);
 
-      background: var(--paper);
+  font-family:
+    "DM Sans",
+    Arial,
+    sans-serif;
 
-      color: var(--dark);
+  -webkit-font-smoothing:antialiased;
 
-      font-family:
-        "DM Sans",
-        Arial,
-        sans-serif;
+  overflow-x:hidden;
 
-      -webkit-font-smoothing: antialiased;
+}
 
-      overflow-x: hidden;
+a{
+  color:inherit;
+  text-decoration:none;
+}
 
-    }
 
+/* =====================================================
+   HERO
+===================================================== */
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+.fashion-hero{
 
+  position:relative;
 
-    /* =====================================================
-       HERO
-    ===================================================== */
+  overflow:hidden;
 
-    .fashion-hero {
+  background:var(--ivory);
 
-      position: relative;
+  border-bottom:
+    1px solid var(--line);
 
-      overflow: hidden;
+}
 
-      background: var(--ivory);
+.fashion-hero-inner{
 
-      border-bottom:
-        1px solid var(--line);
+  width:
+    min(1220px,calc(100% - 50px));
 
-    }
+  min-height:525px;
 
+  margin:auto;
 
-    .fashion-hero-inner {
+  display:grid;
 
-      width:
-        min(1220px, calc(100% - 50px));
+  grid-template-columns:
+    1.05fr .95fr;
 
-      min-height: 525px;
+  align-items:center;
 
-      margin: auto;
+  gap:75px;
 
-      display: grid;
+  padding:80px 0;
 
-      grid-template-columns:
-        1.05fr .95fr;
+}
 
-      align-items: center;
+.fashion-hero-copy{
+  max-width:670px;
+}
 
-      gap: 75px;
+.fashion-eyebrow{
 
-      padding: 80px 0;
+  display:flex;
 
-    }
+  align-items:center;
 
+  gap:12px;
 
-    .fashion-hero-copy {
-      max-width: 670px;
-    }
+  margin-bottom:24px;
 
+  color:var(--clay);
 
-    .fashion-eyebrow {
+  font-size:9px;
 
-      display: flex;
+  font-weight:600;
 
-      align-items: center;
+  letter-spacing:3px;
 
-      gap: 12px;
+  text-transform:uppercase;
 
-      margin-bottom: 24px;
+}
 
-      color: var(--clay);
+.fashion-eyebrow::before{
 
-      font-size: 9px;
+  content:"";
 
-      font-weight: 600;
+  width:30px;
 
-      letter-spacing: 3px;
+  height:1px;
 
-      text-transform: uppercase;
+  background:var(--clay);
 
-    }
+}
 
+.fashion-hero h1{
 
-    .fashion-eyebrow::before {
+  max-width:720px;
 
-      content: "";
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      width: 30px;
+  font-size:
+    clamp(58px,7vw,92px);
 
-      height: 1px;
+  font-weight:400;
 
-      background: var(--clay);
+  line-height:.94;
 
-    }
+  letter-spacing:-2px;
 
+}
 
-    .fashion-hero h1 {
+.fashion-hero h1 em{
 
-      max-width: 720px;
+  color:var(--clay);
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+  font-weight:400;
 
-      font-size:
-        clamp(58px, 7vw, 92px);
+}
 
-      font-weight: 400;
+.fashion-hero-text{
 
-      line-height: .94;
+  max-width:550px;
 
-      letter-spacing: -2px;
+  margin-top:28px;
 
-    }
+  color:var(--body);
 
+  font-size:14px;
 
-    .fashion-hero h1 em {
+  line-height:1.9;
 
-      color: var(--clay);
+}
 
-      font-weight: 400;
 
-    }
+/* =====================================================
+   HERO ART
+===================================================== */
 
+.fashion-hero-art{
 
-    .fashion-hero-text {
+  position:relative;
 
-      max-width: 550px;
+  min-height:360px;
 
-      margin-top: 28px;
+  display:flex;
 
-      color: var(--body);
+  align-items:center;
 
-      font-size: 14px;
+  justify-content:center;
 
-      line-height: 1.9;
+}
 
-    }
+.fashion-circle{
 
+  position:relative;
 
-    /* =====================================================
-       HERO ART
-    ===================================================== */
+  width:min(340px,75vw);
 
-    .fashion-hero-art {
+  aspect-ratio:1;
 
-      position: relative;
+  border-radius:50%;
 
-      min-height: 360px;
+  background:#DED7D0;
 
-      display: flex;
+  box-shadow:
+    0 28px 70px rgba(48,45,42,.09);
 
-      align-items: center;
+}
 
-      justify-content: center;
+.fashion-circle::before{
 
-    }
+  content:"";
 
+  position:absolute;
 
-    .fashion-circle {
+  inset:12%;
 
-      position: relative;
+  border:
+    1px solid rgba(48,45,42,.14);
 
-      width:
-        min(340px, 75vw);
+  border-radius:50%;
 
-      aspect-ratio: 1;
+}
 
-      border-radius: 50%;
+.fashion-circle::after{
 
-      background: #DED7D0;
+  content:"";
 
-      box-shadow:
-        0 28px 70px rgba(48,45,42,.09);
+  position:absolute;
 
-    }
+  width:47%;
 
+  height:47%;
 
-    .fashion-circle::before {
+  left:26.5%;
 
-      content: "";
+  top:26.5%;
 
-      position: absolute;
+  border:
+    1px solid rgba(48,45,42,.11);
 
-      inset: 12%;
+  border-radius:50%;
 
-      border:
-        1px solid rgba(48,45,42,.14);
+}
 
-      border-radius: 50%;
+.fashion-word{
 
-    }
+  position:absolute;
 
+  inset:0;
 
-    .fashion-circle::after {
+  display:flex;
 
-      content: "";
+  align-items:center;
 
-      position: absolute;
+  justify-content:center;
 
-      width: 47%;
+  color:rgba(48,45,42,.42);
 
-      height: 47%;
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      left: 26.5%;
+  font-size:46px;
 
-      top: 26.5%;
+  font-style:italic;
 
-      border:
-        1px solid rgba(48,45,42,.11);
+}
 
-      border-radius: 50%;
+.fashion-floating-note{
 
-    }
+  position:absolute;
 
+  right:2%;
 
-    .fashion-word {
+  bottom:9%;
 
-      position: absolute;
+  width:158px;
 
-      inset: 0;
+  padding:19px;
 
-      display: flex;
+  background:rgba(251,250,248,.96);
 
-      align-items: center;
+  border:
+    1px solid rgba(48,45,42,.08);
 
-      justify-content: center;
+  box-shadow:
+    0 15px 35px rgba(48,45,42,.09);
 
-      color: rgba(48,45,42,.42);
+}
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+.fashion-floating-note span{
 
-      font-size: 46px;
+  display:block;
 
-      font-style: italic;
+  margin-bottom:7px;
 
-    }
+  color:var(--clay);
 
+  font-size:7px;
 
-    .fashion-floating-note {
+  font-weight:600;
 
-      position: absolute;
+  letter-spacing:2px;
 
-      right: 2%;
+  text-transform:uppercase;
 
-      bottom: 9%;
+}
 
-      width: 158px;
+.fashion-floating-note strong{
 
-      padding: 19px;
+  color:var(--dark);
 
-      background:
-        rgba(251,250,248,.96);
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      border:
-        1px solid rgba(48,45,42,.08);
+  font-size:19px;
 
-      box-shadow:
-        0 15px 35px rgba(48,45,42,.09);
+  font-weight:400;
 
-    }
+  line-height:1.15;
 
+}
 
-    .fashion-floating-note span {
 
-      display: block;
+/* =====================================================
+   CONTENT
+===================================================== */
 
-      margin-bottom: 7px;
+.fashion-content{
 
-      color: var(--clay);
+  width:
+    min(1220px,calc(100% - 50px));
 
-      font-size: 7px;
+  margin:auto;
 
-      font-weight: 600;
+  padding:95px 0 115px;
 
-      letter-spacing: 2px;
+}
 
-      text-transform: uppercase;
+.fashion-section-heading{
 
-    }
+  display:flex;
 
+  align-items:flex-end;
 
-    .fashion-floating-note strong {
+  justify-content:space-between;
 
-      color: var(--dark);
+  gap:30px;
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+  margin-bottom:45px;
 
-      font-size: 19px;
+}
 
-      font-weight: 400;
+.fashion-section-heading h2{
 
-      line-height: 1.15;
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-    }
+  font-size:45px;
 
+  font-weight:400;
 
-    /* =====================================================
-       CONTENT
-    ===================================================== */
+  line-height:1;
 
-    .fashion-content {
+}
 
-      width:
-        min(1220px, calc(100% - 50px));
+.fashion-section-heading p{
 
-      margin: auto;
+  max-width:410px;
 
-      padding:
-        95px 0 115px;
+  color:var(--muted);
 
-    }
+  font-size:11px;
 
+  line-height:1.7;
 
-    .fashion-section-heading {
+  text-align:right;
 
-      display: flex;
+}
 
-      align-items: flex-end;
 
-      justify-content: space-between;
+/* =====================================================
+   ARTICLE GRID
+===================================================== */
 
-      gap: 30px;
+.fashion-grid{
 
-      margin-bottom: 45px;
+  display:grid;
 
-    }
+  grid-template-columns:
+    repeat(3,1fr);
 
+  gap:25px;
 
-    .fashion-section-heading h2 {
+}
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
 
-      font-size: 45px;
+/* =====================================================
+   ARTICLE CARD
+===================================================== */
 
-      font-weight: 400;
+.fashion-card{
 
-      line-height: 1;
+  display:flex;
 
-    }
+  flex-direction:column;
 
+  min-width:0;
 
-    .fashion-section-heading p {
+  background:#F8F6F3;
 
-      max-width: 410px;
+  border:
+    1px solid rgba(48,45,42,.08);
 
-      color: var(--muted);
+  transition:
+    transform .35s ease,
+    box-shadow .35s ease;
 
-      font-size: 11px;
+}
 
-      line-height: 1.7;
+.fashion-card:hover{
 
-      text-align: right;
+  transform:translateY(-6px);
 
-    }
+  box-shadow:
+    0 18px 45px rgba(48,45,42,.08);
 
+}
 
-    /* =====================================================
-       ARTICLE GRID
-    ===================================================== */
 
-    .fashion-grid {
+/* =====================================================
+   CARD VISUAL
+===================================================== */
 
-      display: grid;
+.fashion-card-visual{
 
-      grid-template-columns:
-        repeat(3, 1fr);
+  position:relative;
 
-      gap: 25px;
+  height:235px;
 
-    }
+  overflow:hidden;
 
+  display:flex;
 
-    /* =====================================================
-       ARTICLE CARD
-    ===================================================== */
+  align-items:center;
 
-    .fashion-card {
+  justify-content:center;
 
-      display: flex;
+  cursor:pointer;
 
-      flex-direction: column;
+}
 
-      min-width: 0;
+.fashion-card:nth-child(1)
+.fashion-card-visual{
+  background:#DED7CF;
+}
 
-      background: #F8F6F3;
+.fashion-card:nth-child(2)
+.fashion-card-visual{
+  background:#D8D5CF;
+}
 
-      border:
-        1px solid rgba(48,45,42,.08);
+.fashion-card:nth-child(3)
+.fashion-card-visual{
+  background:#DDD2C9;
+}
 
-      transition:
-        transform .35s ease,
-        box-shadow .35s ease;
+.fashion-card:nth-child(4)
+.fashion-card-visual{
+  background:#D4D7D3;
+}
 
-    }
+.fashion-card:nth-child(5)
+.fashion-card-visual{
+  background:#DAD1C7;
+}
 
+.fashion-card:nth-child(6)
+.fashion-card-visual{
+  background:#D5D5D0;
+}
 
-    .fashion-card:hover {
+.fashion-card:nth-child(7)
+.fashion-card-visual{
+  background:#D9D1C9;
+}
 
-      transform:
-        translateY(-6px);
+.fashion-card:nth-child(8)
+.fashion-card-visual{
+  background:#D7D4CE;
+}
 
-      box-shadow:
-        0 18px 45px rgba(48,45,42,.08);
+.fashion-card:nth-child(9)
+.fashion-card-visual{
+  background:#DED8D0;
+}
 
-    }
+.fashion-card:nth-child(10)
+.fashion-card-visual{
+  background:#D3D7D3;
+}
 
+.fashion-card:nth-child(11)
+.fashion-card-visual{
+  background:#DAD2C9;
+}
 
-    /* =====================================================
-       CARD VISUAL
-    ===================================================== */
+.fashion-card:nth-child(12)
+.fashion-card-visual{
+  background:#D8D5D0;
+}
 
-    .fashion-card-visual {
 
-      position: relative;
+.fashion-card-visual::before{
 
-      height: 235px;
+  content:"";
 
-      overflow: hidden;
+  position:absolute;
 
-      display: flex;
+  width:145px;
 
-      align-items: center;
+  height:145px;
 
-      justify-content: center;
+  border:
+    1px solid rgba(48,45,42,.14);
 
-      cursor: pointer;
+  border-radius:50%;
 
-    }
+  transition:
+    transform .5s ease;
 
+}
 
-    .fashion-card:nth-child(1)
-    .fashion-card-visual {
-      background: #DED7CF;
-    }
+.fashion-card-visual::after{
 
+  content:"";
 
-    .fashion-card:nth-child(2)
-    .fashion-card-visual {
-      background: #D8D5CF;
-    }
+  position:absolute;
 
+  width:90px;
 
-    .fashion-card:nth-child(3)
-    .fashion-card-visual {
-      background: #DDD2C9;
-    }
+  height:90px;
 
+  border:
+    1px solid rgba(48,45,42,.10);
 
-    .fashion-card:nth-child(4)
-    .fashion-card-visual {
-      background: #D4D7D3;
-    }
+  border-radius:50%;
 
+  transition:
+    transform .5s ease;
 
-    .fashion-card:nth-child(5)
-    .fashion-card-visual {
-      background: #DAD1C7;
-    }
+}
 
+.fashion-card:hover
+.fashion-card-visual::before{
 
-    .fashion-card:nth-child(6)
-    .fashion-card-visual {
-      background: #D5D5D0;
-    }
+  transform:scale(1.08);
 
+}
 
-    .fashion-card-visual::before {
+.fashion-card:hover
+.fashion-card-visual::after{
 
-      content: "";
+  transform:scale(.92);
 
-      position: absolute;
+}
 
-      width: 145px;
+.fashion-card-number{
 
-      height: 145px;
+  position:absolute;
 
-      border:
-        1px solid rgba(48,45,42,.14);
+  top:18px;
 
-      border-radius: 50%;
+  left:19px;
 
-      transition:
-        transform .5s ease;
+  z-index:2;
 
-    }
+  color:rgba(48,45,42,.5);
 
+  font-size:8px;
 
-    .fashion-card-visual::after {
+  font-weight:600;
 
-      content: "";
+  letter-spacing:2px;
 
-      position: absolute;
+}
 
-      width: 90px;
+.fashion-card-category{
 
-      height: 90px;
+  position:absolute;
 
-      border:
-        1px solid rgba(48,45,42,.10);
+  top:18px;
 
-      border-radius: 50%;
+  right:18px;
 
-      transition:
-        transform .5s ease;
+  z-index:2;
 
-    }
+  color:rgba(48,45,42,.55);
 
+  font-size:7px;
 
-    .fashion-card:hover
-    .fashion-card-visual::before {
+  font-weight:600;
 
-      transform:
-        scale(1.08);
+  letter-spacing:1.8px;
 
-    }
+  text-transform:uppercase;
 
+}
 
-    .fashion-card:hover
-    .fashion-card-visual::after {
+.fashion-card-icon{
 
-      transform:
-        scale(.92);
+  position:relative;
 
-    }
+  z-index:2;
 
+  color:rgba(48,45,42,.42);
 
-    .fashion-card-number {
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      position: absolute;
+  font-size:28px;
 
-      top: 18px;
+  font-style:italic;
 
-      left: 19px;
+}
 
-      z-index: 2;
 
-      color: rgba(48,45,42,.5);
+/* =====================================================
+   CARD BODY
+===================================================== */
 
-      font-size: 8px;
+.fashion-card-body{
 
-      font-weight: 600;
+  min-height:235px;
 
-      letter-spacing: 2px;
+  padding:27px 27px 29px;
 
-    }
+  display:flex;
 
+  flex-direction:column;
 
-    .fashion-card-category {
+}
 
-      position: absolute;
+.fashion-card-title{
 
-      top: 18px;
+  display:block;
 
-      right: 18px;
+  margin-bottom:13px;
 
-      z-index: 2;
+  color:var(--dark);
 
-      color: rgba(48,45,42,.55);
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      font-size: 7px;
+  font-size:27px;
 
-      font-weight: 600;
+  font-weight:400;
 
-      letter-spacing: 1.8px;
+  line-height:1.12;
 
-      text-transform: uppercase;
+  text-decoration:none;
 
-    }
+  transition:color .25s ease;
 
+}
 
-    .fashion-card-icon {
+.fashion-card-title:hover{
+  color:var(--clay);
+}
 
-      position: relative;
+.fashion-card-body p{
 
-      z-index: 2;
+  color:var(--body);
 
-      color: rgba(48,45,42,.42);
+  font-size:11px;
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+  line-height:1.8;
 
-      font-size: 28px;
+}
 
-      font-style: italic;
+.fashion-card-link{
 
-    }
+  display:inline-block;
 
+  margin-top:auto;
 
-    /* =====================================================
-       CARD BODY
-    ===================================================== */
+  padding-top:22px;
 
-    .fashion-card-body {
+  color:var(--clay);
 
-      min-height: 235px;
+  font-size:8px;
 
-      padding:
-        27px 27px 29px;
+  font-weight:600;
 
-      display: flex;
+  letter-spacing:2px;
 
-      flex-direction: column;
+  text-transform:uppercase;
 
-    }
+}
 
+.fashion-card-link span{
 
-    .fashion-card-title {
+  display:inline-block;
 
-      display: block;
+  margin-left:6px;
 
-      margin-bottom: 13px;
+  transition:transform .25s ease;
 
-      color: var(--dark);
+}
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+.fashion-card-link:hover span{
+  transform:translateX(5px);
+}
 
-      font-size: 27px;
 
-      font-weight: 400;
+/* =====================================================
+   EDITORIAL NOTE
+===================================================== */
 
-      line-height: 1.12;
+.fashion-note{
 
-      text-decoration: none;
+  margin-top:80px;
 
-      transition:
-        color .25s ease;
+  padding:55px 60px;
 
-    }
+  background:var(--ivory);
 
+  border:
+    1px solid var(--line);
 
-    .fashion-card-title:hover {
+  text-align:center;
 
-      color: var(--clay);
+}
 
-    }
+.fashion-note-label{
 
+  margin-bottom:17px;
 
-    .fashion-card-body p {
+  color:var(--clay);
 
-      color: var(--body);
+  font-size:8px;
 
-      font-size: 11px;
+  font-weight:600;
 
-      line-height: 1.8;
+  letter-spacing:2.5px;
 
-    }
+  text-transform:uppercase;
 
+}
 
-    .fashion-card-link {
+.fashion-note h2{
 
-      display: inline-block;
+  max-width:720px;
 
-      margin-top: auto;
+  margin:auto;
 
-      padding-top: 22px;
+  font-family:
+    "DM Serif Display",
+    Georgia,
+    serif;
 
-      color: var(--clay);
+  font-size:
+    clamp(30px,4vw,46px);
 
-      font-size: 8px;
+  font-weight:400;
 
-      font-weight: 600;
+  line-height:1.15;
 
-      letter-spacing: 2px;
+}
 
-      text-transform: uppercase;
+.fashion-note p{
 
-    }
+  max-width:580px;
 
+  margin:18px auto 0;
 
-    .fashion-card-link span {
+  color:var(--body);
 
-      display: inline-block;
+  font-size:12px;
 
-      margin-left: 6px;
+  line-height:1.8;
 
-      transition:
-        transform .25s ease;
+}
 
-    }
 
+/* =====================================================
+   TABLET
+===================================================== */
 
-    .fashion-card-link:hover span {
+@media(max-width:900px){
 
-      transform:
-        translateX(5px);
+  .fashion-hero-inner{
 
-    }
+    grid-template-columns:1fr;
 
+    gap:45px;
 
-    /* =====================================================
-       EDITORIAL NOTE
-    ===================================================== */
+    padding:70px 0 80px;
 
-    .fashion-note {
+  }
 
-      margin-top: 80px;
+  .fashion-hero-copy{
+    max-width:700px;
+  }
 
-      padding:
-        55px 60px;
+  .fashion-hero-art{
+    min-height:300px;
+  }
 
-      background: var(--ivory);
+  .fashion-grid{
+    grid-template-columns:repeat(2,1fr);
+  }
 
-      border:
-        1px solid var(--line);
+}
 
-      text-align: center;
 
-    }
+/* =====================================================
+   MOBILE
+===================================================== */
 
+@media(max-width:600px){
 
-    .fashion-note-label {
+  .fashion-hero-inner{
 
-      margin-bottom: 17px;
+    width:calc(100% - 30px);
 
-      color: var(--clay);
+    padding:58px 0 65px;
 
-      font-size: 8px;
+  }
 
-      font-weight: 600;
+  .fashion-eyebrow{
+    margin-bottom:19px;
+  }
 
-      letter-spacing: 2.5px;
+  .fashion-hero h1{
 
-      text-transform: uppercase;
+    font-size:57px;
 
-    }
+    letter-spacing:-1.5px;
 
+  }
 
-    .fashion-note h2 {
+  .fashion-hero-text{
 
-      max-width: 720px;
+    margin-top:22px;
 
-      margin: auto;
+    font-size:13px;
 
-      font-family:
-        "DM Serif Display",
-        Georgia,
-        serif;
+    line-height:1.8;
 
-      font-size:
-        clamp(30px, 4vw, 46px);
+  }
 
-      font-weight: 400;
+  .fashion-hero-art{
+    min-height:260px;
+  }
 
-      line-height: 1.15;
+  .fashion-circle{
+    width:250px;
+  }
 
-    }
+  .fashion-word{
+    font-size:38px;
+  }
 
+  .fashion-floating-note{
 
-    .fashion-note p {
+    right:0;
 
-      max-width: 580px;
+    bottom:0;
 
-      margin: 18px auto 0;
+    width:125px;
 
-      color: var(--body);
+    padding:14px;
 
-      font-size: 12px;
+  }
 
-      line-height: 1.8;
+  .fashion-floating-note strong{
+    font-size:16px;
+  }
 
-    }
+  .fashion-content{
 
+    width:calc(100% - 30px);
 
-    /* =====================================================
-       TABLET
-    ===================================================== */
+    padding:65px 0 80px;
 
-    @media (max-width: 900px) {
+  }
 
-      .fashion-hero-inner {
+  .fashion-section-heading{
 
-        grid-template-columns: 1fr;
+    display:block;
 
-        gap: 45px;
+    margin-bottom:30px;
 
-        padding:
-          70px 0 80px;
+  }
 
-      }
+  .fashion-section-heading h2{
+    font-size:38px;
+  }
 
+  .fashion-section-heading p{
 
-      .fashion-hero-copy {
-        max-width: 700px;
-      }
+    margin-top:14px;
 
+    text-align:left;
 
-      .fashion-hero-art {
-        min-height: 300px;
-      }
+    font-size:10.5px;
 
+  }
 
-      .fashion-grid {
+  .fashion-grid{
 
-        grid-template-columns:
-          repeat(2, 1fr);
+    grid-template-columns:1fr;
 
-      }
+    gap:18px;
 
-    }
+  }
 
+  .fashion-card-visual{
+    height:220px;
+  }
 
-    /* =====================================================
-       MOBILE
-    ===================================================== */
+  .fashion-card-body{
 
-    @media (max-width: 600px) {
+    min-height:215px;
 
-      .fashion-hero-inner {
+    padding:24px;
 
-        width:
-          calc(100% - 30px);
+  }
 
-        padding:
-          58px 0 65px;
+  .fashion-card-title{
+    font-size:25px;
+  }
 
-      }
+  .fashion-card-body p{
+    font-size:11px;
+  }
 
+  .fashion-note{
 
-      .fashion-eyebrow {
+    margin-top:55px;
 
-        margin-bottom: 19px;
+    padding:40px 22px;
 
-      }
+  }
 
+  .fashion-note h2{
+    font-size:31px;
+  }
 
-      .fashion-hero h1 {
+}
 
-        font-size: 57px;
 
-        letter-spacing: -1.5px;
+/* =====================================================
+   SMALL PHONES
+===================================================== */
 
-      }
+@media(max-width:375px){
 
+  .fashion-hero-inner,
+  .fashion-content{
 
-      .fashion-hero-text {
+    width:calc(100% - 26px);
 
-        margin-top: 22px;
+  }
 
-        font-size: 13px;
+  .fashion-hero h1{
+    font-size:51px;
+  }
 
-        line-height: 1.8;
+  .fashion-circle{
+    width:225px;
+  }
 
-      }
+  .fashion-floating-note{
+    width:115px;
+  }
 
+  .fashion-card-body{
+    padding:22px;
+  }
 
-      .fashion-hero-art {
+  .fashion-card-title{
+    font-size:24px;
+  }
 
-        min-height: 260px;
+}
 
-      }
 
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
 
-      .fashion-circle {
+@media(prefers-reduced-motion:reduce){
 
-        width: 250px;
+  html{
+    scroll-behavior:auto;
+  }
 
-      }
+  .fashion-card,
+  .fashion-card-title,
+  .fashion-card-link span,
+  .fashion-card-visual::before,
+  .fashion-card-visual::after{
 
+    transition:none;
 
-      .fashion-word {
+  }
 
-        font-size: 38px;
+}
 
-      }
-
-
-      .fashion-floating-note {
-
-        right: 0;
-
-        bottom: 0;
-
-        width: 125px;
-
-        padding: 14px;
-
-      }
-
-
-      .fashion-floating-note strong {
-
-        font-size: 16px;
-
-      }
-
-
-      .fashion-content {
-
-        width:
-          calc(100% - 30px);
-
-        padding:
-          65px 0 80px;
-
-      }
-
-
-      .fashion-section-heading {
-
-        display: block;
-
-        margin-bottom: 30px;
-
-      }
-
-
-      .fashion-section-heading h2 {
-
-        font-size: 38px;
-
-      }
-
-
-      .fashion-section-heading p {
-
-        margin-top: 14px;
-
-        text-align: left;
-
-        font-size: 10.5px;
-
-      }
-
-
-      .fashion-grid {
-
-        grid-template-columns: 1fr;
-
-        gap: 18px;
-
-      }
-
-
-      .fashion-card-visual {
-
-        height: 220px;
-
-      }
-
-
-      .fashion-card-body {
-
-        min-height: 215px;
-
-        padding: 24px;
-
-      }
-
-
-      .fashion-card-title {
-
-        font-size: 25px;
-
-      }
-
-
-      .fashion-card-body p {
-
-        font-size: 11px;
-
-      }
-
-
-      .fashion-note {
-
-        margin-top: 55px;
-
-        padding:
-          40px 22px;
-
-      }
-
-
-      .fashion-note h2 {
-
-        font-size: 31px;
-
-      }
-
-    }
-
-
-    /* =====================================================
-       SMALL PHONES
-    ===================================================== */
-
-    @media (max-width: 375px) {
-
-      .fashion-hero-inner,
-      .fashion-content {
-
-        width:
-          calc(100% - 26px);
-
-      }
-
-
-      .fashion-hero h1 {
-
-        font-size: 51px;
-
-      }
-
-
-      .fashion-circle {
-
-        width: 225px;
-
-      }
-
-
-      .fashion-floating-note {
-
-        width: 115px;
-
-      }
-
-
-      .fashion-card-body {
-
-        padding: 22px;
-
-      }
-
-
-      .fashion-card-title {
-
-        font-size: 24px;
-
-      }
-
-    }
-
-
-    /* =====================================================
-       REDUCED MOTION
-    ===================================================== */
-
-    @media (prefers-reduced-motion: reduce) {
-
-      html {
-        scroll-behavior: auto;
-      }
-
-      .fashion-card,
-      .fashion-card-title,
-      .fashion-card-link span,
-      .fashion-card-visual::before,
-      .fashion-card-visual::after {
-
-        transition: none;
-
-      }
-
-    }
-
-  </style>
+</style>
 
 </head>
 
+
 <body>
 
-  <!-- =====================================================
-       HEADER
-  ===================================================== -->
 
-  <div id="header"></div>
+<!-- =====================================================
+     HEADER
+===================================================== -->
 
-  <!-- =====================================================
-       MAIN
-  ===================================================== -->
-
-  <main>
+<div id="header"></div>
 
 
-<!-- ===================================================
+<!-- =====================================================
+     MAIN
+===================================================== -->
+
+<main>
+
+
+<!-- =====================================================
      HERO
-=================================================== -->
+===================================================== -->
 
 <section class="fashion-hero">
 
   <div class="fashion-hero-inner">
-
 
     <div class="fashion-hero-copy">
 
@@ -1185,18 +1094,18 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         The Fashion Journal
       </div>
 
-
       <h1>
         Style that feels
         <em>like you.</em>
       </h1>
 
-
       <p class="fashion-hero-text">
+
         Discover thoughtful style ideas, timeless
         wardrobe inspiration, seasonal looks, and
         simple ways to make everyday dressing feel
         more personal.
+
       </p>
 
     </div>
@@ -1211,7 +1120,6 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         </span>
 
       </div>
-
 
       <div class="fashion-floating-note">
 
@@ -1228,15 +1136,14 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
 
     </div>
 
-
   </div>
 
 </section>
 
 
-<!-- ===================================================
+<!-- =====================================================
      ARTICLES
-=================================================== -->
+===================================================== -->
 
 <section class="fashion-content">
 
@@ -1247,11 +1154,12 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
       Style &amp; wardrobe
     </h2>
 
-
     <p>
+
       Stories about personal style, thoughtful wardrobes,
       seasonal dressing, and the small details that
       make an outfit feel distinctly yours.
+
     </p>
 
   </div>
@@ -1260,9 +1168,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
   <div class="fashion-grid">
 
 
-    <!-- =================================================
-         ARTICLE 01
-    ================================================= -->
+    <!-- ARTICLE 01 -->
 
     <article class="fashion-card">
 
@@ -1272,20 +1178,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read Building a Timeless Wardrobe"
       >
 
-        <span class="fashion-card-number">
-          01
-        </span>
+        <span class="fashion-card-number">01</span>
 
-        <span class="fashion-card-category">
-          Wardrobe
-        </span>
+        <span class="fashion-card-category">Wardrobe</span>
 
-        <span class="fashion-card-icon">
-          Timeless
-        </span>
+        <span class="fashion-card-icon">Timeless</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1296,20 +1195,17 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           Building a Timeless Wardrobe
         </a>
 
-
         <p>
           A thoughtful approach to choosing pieces
           that can stay useful season after season
           without feeling predictable.
         </p>
 
-
         <a
           href="timeless-wardrobe-essentials.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1317,9 +1213,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
     </article>
 
 
-    <!-- =================================================
-         ARTICLE 02
-    ================================================= -->
+    <!-- ARTICLE 02 -->
 
     <article class="fashion-card">
 
@@ -1329,20 +1223,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read Effortless Everyday Outfit Ideas"
       >
 
-        <span class="fashion-card-number">
-          02
-        </span>
+        <span class="fashion-card-number">02</span>
 
-        <span class="fashion-card-category">
-          Everyday
-        </span>
+        <span class="fashion-card-category">Everyday</span>
 
-        <span class="fashion-card-icon">
-          Ease
-        </span>
+        <span class="fashion-card-icon">Ease</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1353,20 +1240,17 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           Effortless Everyday Outfit Ideas
         </a>
 
-
         <p>
           Simple combinations and styling thoughts for
           getting dressed beautifully without spending
           too much time thinking about it.
         </p>
 
-
         <a
           href="effortless-everyday-outfits.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1374,9 +1258,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
     </article>
 
 
-    <!-- =================================================
-         ARTICLE 03
-    ================================================= -->
+    <!-- ARTICLE 03 -->
 
     <article class="fashion-card">
 
@@ -1386,20 +1268,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read Dressing With the Seasons"
       >
 
-        <span class="fashion-card-number">
-          03
-        </span>
+        <span class="fashion-card-number">03</span>
 
-        <span class="fashion-card-category">
-          Seasonal
-        </span>
+        <span class="fashion-card-category">Seasonal</span>
 
-        <span class="fashion-card-icon">
-          Rhythm
-        </span>
+        <span class="fashion-card-icon">Rhythm</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1410,20 +1285,17 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           Dressing With the Seasons
         </a>
 
-
         <p>
           How changing temperatures, textures, and
           colours can naturally shape a wardrobe
           throughout the year.
         </p>
 
-
         <a
           href="seasonal-style-guide.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1431,9 +1303,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
     </article>
 
 
-    <!-- =================================================
-         ARTICLE 04
-    ================================================= -->
+    <!-- ARTICLE 04 -->
 
     <article class="fashion-card">
 
@@ -1443,20 +1313,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read The Quiet Power of Neutral Dressing"
       >
 
-        <span class="fashion-card-number">
-          04
-        </span>
+        <span class="fashion-card-number">04</span>
 
-        <span class="fashion-card-category">
-          Colour
-        </span>
+        <span class="fashion-card-category">Colour</span>
 
-        <span class="fashion-card-icon">
-          Neutral
-        </span>
+        <span class="fashion-card-icon">Neutral</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1467,20 +1330,17 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           The Quiet Power of Neutral Dressing
         </a>
 
-
         <p>
           Why soft neutrals can create a wardrobe that
           feels calm, flexible, refined, and surprisingly
           expressive.
         </p>
 
-
         <a
           href="neutral-outfit-ideas.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1488,9 +1348,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
     </article>
 
 
-    <!-- =================================================
-         ARTICLE 05
-    ================================================= -->
+    <!-- ARTICLE 05 -->
 
     <article class="fashion-card">
 
@@ -1500,20 +1358,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read The Details That Define Personal Style"
       >
 
-        <span class="fashion-card-number">
-          05
-        </span>
+        <span class="fashion-card-number">05</span>
 
-        <span class="fashion-card-category">
-          Personal Style
-        </span>
+        <span class="fashion-card-category">Personal Style</span>
 
-        <span class="fashion-card-icon">
-          Character
-        </span>
+        <span class="fashion-card-icon">Character</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1524,20 +1375,17 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           The Details That Define Personal Style
         </a>
 
-
         <p>
           Sometimes personal style is found in the
           smallest choices: a texture, silhouette,
           accessory, or familiar favourite.
         </p>
 
-
         <a
           href="personal-style-details.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1545,9 +1393,7 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
     </article>
 
 
-    <!-- =================================================
-         ARTICLE 06
-    ================================================= -->
+    <!-- ARTICLE 06 -->
 
     <article class="fashion-card">
 
@@ -1557,20 +1403,13 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
         aria-label="Read A Simple Closet Refresh"
       >
 
-        <span class="fashion-card-number">
-          06
-        </span>
+        <span class="fashion-card-number">06</span>
 
-        <span class="fashion-card-category">
-          Refresh
-        </span>
+        <span class="fashion-card-category">Refresh</span>
 
-        <span class="fashion-card-icon">
-          Renew
-        </span>
+        <span class="fashion-card-icon">Renew</span>
 
       </a>
-
 
       <div class="fashion-card-body">
 
@@ -1581,20 +1420,287 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
           A Simple Closet Refresh
         </a>
 
-
         <p>
           A calm way to rethink what you already own,
           rediscover forgotten pieces, and make everyday
           dressing feel fresh again.
         </p>
 
-
         <a
           href="simple-closet-refresh.html"
           class="fashion-card-link"
         >
-          Read article
-          <span>→</span>
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 07 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="thoughtful-accessory-styling.html"
+        class="fashion-card-visual"
+        aria-label="Read The Art of Thoughtful Accessory Styling"
+      >
+
+        <span class="fashion-card-number">07</span>
+
+        <span class="fashion-card-category">Accessories</span>
+
+        <span class="fashion-card-icon">Detail</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="thoughtful-accessory-styling.html"
+          class="fashion-card-title"
+        >
+          The Art of Thoughtful Accessory Styling
+        </a>
+
+        <p>
+          Explore how carefully chosen accessories can
+          bring personality, balance, and quiet character
+          to everyday outfits.
+        </p>
+
+        <a
+          href="thoughtful-accessory-styling.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 08 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="fabric-texture-fashion-guide.html"
+        class="fashion-card-visual"
+        aria-label="Read The Beauty of Fabric and Texture"
+      >
+
+        <span class="fashion-card-number">08</span>
+
+        <span class="fashion-card-category">Fabrics</span>
+
+        <span class="fashion-card-icon">Texture</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="fabric-texture-fashion-guide.html"
+          class="fashion-card-title"
+        >
+          The Beauty of Fabric and Texture
+        </a>
+
+        <p>
+          Discover how linen, cotton, wool, and other
+          fabrics influence the feel, character, and
+          versatility of everyday clothing.
+        </p>
+
+        <a
+          href="fabric-texture-fashion-guide.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 09 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="minimalist-fashion-ideas.html"
+        class="fashion-card-visual"
+        aria-label="Read The Beauty of Minimalist Fashion"
+      >
+
+        <span class="fashion-card-number">09</span>
+
+        <span class="fashion-card-category">Minimalism</span>
+
+        <span class="fashion-card-icon">Simple</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="minimalist-fashion-ideas.html"
+          class="fashion-card-title"
+        >
+          The Beauty of Minimalist Fashion
+        </a>
+
+        <p>
+          Explore simple silhouettes, thoughtful
+          combinations, and understated details that
+          create a naturally refined style.
+        </p>
+
+        <a
+          href="minimalist-fashion-ideas.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 10 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="comfortable-travel-outfits.html"
+        class="fashion-card-visual"
+        aria-label="Read Comfortable Style for Every Journey"
+      >
+
+        <span class="fashion-card-number">10</span>
+
+        <span class="fashion-card-category">Travel Style</span>
+
+        <span class="fashion-card-icon">Journey</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="comfortable-travel-outfits.html"
+          class="fashion-card-title"
+        >
+          Comfortable Style for Every Journey
+        </a>
+
+        <p>
+          Thoughtful outfit ideas for travel days,
+          combining practical layers, versatile pieces,
+          and comfortable everyday fabrics.
+        </p>
+
+        <a
+          href="comfortable-travel-outfits.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 11 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="fashion-layering-guide.html"
+        class="fashion-card-visual"
+        aria-label="Read The Art of Layering Clothes"
+      >
+
+        <span class="fashion-card-number">11</span>
+
+        <span class="fashion-card-category">Styling</span>
+
+        <span class="fashion-card-icon">Layers</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="fashion-layering-guide.html"
+          class="fashion-card-title"
+        >
+          The Art of Layering Clothes
+        </a>
+
+        <p>
+          Learn how different lengths, fabrics, and
+          complementary pieces can create balanced
+          outfits with depth and versatility.
+        </p>
+
+        <a
+          href="fashion-layering-guide.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
+        </a>
+
+      </div>
+
+    </article>
+
+
+    <!-- ARTICLE 12 -->
+
+    <article class="fashion-card">
+
+      <a
+        href="creating-a-signature-style.html"
+        class="fashion-card-visual"
+        aria-label="Read Creating a Signature Personal Style"
+      >
+
+        <span class="fashion-card-number">12</span>
+
+        <span class="fashion-card-category">Personal Style</span>
+
+        <span class="fashion-card-icon">Identity</span>
+
+      </a>
+
+      <div class="fashion-card-body">
+
+        <a
+          href="creating-a-signature-style.html"
+          class="fashion-card-title"
+        >
+          Creating a Signature Personal Style
+        </a>
+
+        <p>
+          Discover how favourite colours, familiar
+          silhouettes, and meaningful details can
+          come together in a consistent personal style.
+        </p>
+
+        <a
+          href="creating-a-signature-style.html"
+          class="fashion-card-link"
+        >
+          Read article <span>→</span>
         </a>
 
       </div>
@@ -1615,12 +1721,10 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
       Evermere Perspective
     </div>
 
-
     <h2>
       Good style does not need
       to ask for attention.
     </h2>
-
 
     <p>
       The most memorable personal style often feels
@@ -1635,21 +1739,22 @@ content="Explore thoughtful fashion stories, timeless style ideas, seasonal ward
 </section>
 
 
-  </main>
+</main>
 
-  <!-- =====================================================
-       FOOTER
-  ===================================================== -->
 
-  <div id="footer"></div>
+<!-- =====================================================
+     FOOTER
+===================================================== -->
 
-  <!-- =====================================================
-       HEADER + FOOTER
-  ===================================================== -->
+<div id="footer"></div>
 
-  <script src="header.js"></script>
 
-  <script src="footer.js"></script>
+<!-- =====================================================
+     HEADER + FOOTER SCRIPTS
+===================================================== -->
+
+<script src="header.js"></script>
+<script src="footer.js"></script>
 
 </body>
 </html>
