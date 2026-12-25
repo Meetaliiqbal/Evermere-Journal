@@ -1,0 +1,1075 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<meta name="referrer" content="no-referrer">
+
+<title>The Beauty of Minimalist Fashion — Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Discover the beauty of minimalist fashion through thoughtful wardrobe choices, simple silhouettes, versatile colours, and understated everyday combinations."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F2EFEA;
+  --warm:#ECE8E1;
+  --clay:#9A806E;
+  --clay-dark:#806756;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--clay);
+}
+
+.article-hero h1{
+  max-width:850px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(48px,6vw,76px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--clay);
+}
+
+
+/* =====================================================
+   ARTICLE
+===================================================== */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* =====================================================
+   MINIMALIST LIST
+===================================================== */
+
+.minimalist-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--warm);
+  border:1px solid var(--line);
+}
+
+.minimalist-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.minimalist-list ul{
+  margin-left:18px;
+}
+
+.minimalist-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.minimalist-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#C2B3A6;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:
+    transform .25s ease,
+    background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* =====================================================
+   STYLE NOTE
+===================================================== */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#F1EEE8;
+  border-left:3px solid var(--clay);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(154,128,110,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* =====================================================
+   BACK
+===================================================== */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:45px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .minimalist-list{
+    padding:25px 22px;
+  }
+
+  .minimalist-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:40px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     SHARED HEADER
+===================================================== -->
+
+<div id="header"></div>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Fashion &amp; Style
+    </div>
+
+
+    <h1>
+      The Beauty of
+      Minimalist Fashion
+    </h1>
+
+
+    <p class="article-intro">
+
+      Explore the appeal of simple silhouettes,
+      thoughtful wardrobe choices, and understated
+      combinations that make everyday dressing feel
+      effortless and personal.
+
+    </p>
+
+
+    <div class="article-meta">
+
+      <span>
+        Fashion
+      </span>
+
+      <span>
+        7 min read
+      </span>
+
+      <span>
+        Evermere Journal
+      </span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     ARTICLE
+===================================================== -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+
+      <p class="lead">
+
+        Minimalist fashion is built around the idea
+        that simplicity can be expressive. It brings
+        attention to thoughtful shapes, useful pieces,
+        comfortable fabrics, and details that feel
+        intentional rather than excessive.
+
+      </p>
+
+
+      <p>
+
+        A simple outfit can have just as much character
+        as a more elaborate combination. A well-cut
+        shirt, comfortable trousers, and carefully
+        chosen shoes can create a look that feels
+        balanced without needing too many additions.
+
+      </p>
+
+
+      <p>
+
+        The appeal of this approach is not about
+        following strict rules or removing personality.
+        It is about discovering which pieces work
+        naturally together and allowing each one
+        to contribute something meaningful.
+
+      </p>
+
+
+<style>
+.adsterra-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+  overflow: hidden;
+}
+
+.adsterra-mobile {
+  display: none;
+}
+
+.adsterra-desktop {
+  display: flex;
+}
+
+@media (max-width: 650px) {
+  .adsterra-desktop {
+    display: none;
+  }
+
+  .adsterra-mobile {
+    display: flex;
+  }
+}
+</style>
+
+<div class="adsterra-banner adsterra-mobile">
+<script>
+  atOptions = {
+    'key' : '5e7389eec83e9ea26406ae54b19b129f',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+</div>
+
+<div class="adsterra-banner adsterra-desktop">
+<script>
+  atOptions = {
+    'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+</div>
+
+
+
+      <!-- =================================================
+           SECTION 01
+      ================================================== -->
+
+      <h2>
+        Understand the idea of less but better
+      </h2>
+
+
+      <p>
+
+        A minimalist wardrobe begins with understanding
+        what you genuinely use. Rather than collecting
+        pieces for every passing trend, pay attention
+        to the clothes that fit naturally into your
+        everyday routine.
+
+      </p>
+
+
+      <p>
+
+        Some people rely on comfortable trousers,
+        simple shirts, and versatile outer layers.
+        Others prefer relaxed dresses, soft knitwear,
+        or understated combinations with interesting
+        textures.
+
+      </p>
+
+
+      <p>
+
+        The important part is choosing items that
+        serve a purpose and can be worn in several
+        different ways. This makes getting dressed
+        more straightforward while leaving room
+        for individual preferences.
+
+      </p>
+
+
+      <div class="minimalist-list">
+
+        <div class="minimalist-list-title">
+          Elements of a considered wardrobe
+        </div>
+
+        <ul>
+
+          <li>
+            Comfortable everyday pieces that suit
+            your regular activities.
+          </li>
+
+          <li>
+            Simple silhouettes that are easy to
+            combine with other garments.
+          </li>
+
+          <li>
+            Colours that work naturally together.
+          </li>
+
+          <li>
+            Versatile layers for different settings
+            and changing weather.
+          </li>
+
+          <li>
+            A few personal details that bring
+            individuality to simple outfits.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 02
+      ================================================== -->
+
+      <h2>
+        Make simplicity feel interesting
+      </h2>
+
+
+      <p>
+
+        Minimalist fashion does not have to look
+        plain or predictable. Small differences in
+        proportion, fabric, and texture can create
+        plenty of visual interest.
+
+      </p>
+
+
+      <p>
+
+        A relaxed shirt paired with structured
+        trousers can feel different from a soft
+        knit worn with a flowing skirt. Even when
+        the colours remain understated, the
+        contrast between shapes gives the outfit
+        its own character.
+
+      </p>
+
+
+      <p>
+
+        Accessories can also bring a personal
+        finishing touch. A textured bag, a simple
+        watch, or a favourite pair of shoes can
+        add distinction without changing the
+        overall simplicity of the look.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CTA — END OF SECTION 02
+      ================================================== -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          A Simpler Style Direction
+        </div>
+
+
+        <h2>
+          Find beauty in
+          the essentials.
+        </h2>
+
+
+        <p>
+
+          Discover thoughtful fashion selections
+          and versatile pieces that bring simplicity,
+          comfort, and quiet character to everyday
+          dressing.
+
+        </p>
+
+
+        <a
+          href="fashionidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Explore Minimalist Style
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+
+      <!-- =================================================
+           SECTION 03
+      ================================================== -->
+
+      <h2>
+        Build around versatile colours
+      </h2>
+
+
+      <p>
+
+        Colour plays an important role in creating
+        a wardrobe that feels connected. Many
+        minimalist combinations use a foundation
+        of neutral shades, but there is no need
+        to limit every choice to the same palette.
+
+      </p>
+
+
+      <p>
+
+        Cream, navy, grey, brown, black, and soft
+        earthy shades can work together in many
+        different combinations. A favourite colour
+        can also become part of the wardrobe through
+        a shirt, knitwear, or an individual accessory.
+
+      </p>
+
+
+      <p>
+
+        The goal is to choose colours that feel
+        comfortable to wear and can be combined
+        without too much effort. A consistent
+        palette creates flexibility while still
+        allowing room for variety.
+
+      </p>
+
+
+
+      <!-- =================================================
+           STYLE NOTE
+      ================================================== -->
+
+      <div class="article-tip">
+
+        <p>
+
+          Simplicity is not the absence of personality.
+          It is the freedom to let the details that
+          matter have more room to be noticed.
+
+        </p>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 04
+      ================================================== -->
+
+      <h2>
+        Pay attention to fit and proportion
+      </h2>
+
+
+      <p>
+
+        The shape of a garment can influence an
+        entire outfit. Minimalist combinations
+        often rely on clean lines and balanced
+        proportions rather than complicated
+        patterns or decorative details.
+
+      </p>
+
+
+      <p>
+
+        Consider how different pieces sit together.
+        A relaxed top might work well with a more
+        structured layer, while wider trousers can
+        be paired with a simpler shirt or knit.
+
+      </p>
+
+
+      <p>
+
+        Comfort should remain part of the decision.
+        Clothing that allows natural movement and
+        suits the occasion is more likely to become
+        a useful part of everyday dressing.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 05
+      ================================================== -->
+
+      <h2>
+        Choose quality with care
+      </h2>
+
+
+      <p>
+
+        A thoughtful minimalist wardrobe benefits
+        from pieces that can remain useful through
+        regular wear. Fabric, stitching, comfort,
+        and practical details are all worth
+        considering when choosing something new.
+
+      </p>
+
+
+      <p>
+
+        Quality does not always depend on a
+        particular label or price. It is more
+        helpful to consider whether a garment
+        feels well made, suits its intended use,
+        and can be cared for without unnecessary
+        difficulty.
+
+      </p>
+
+
+      <p>
+
+        Taking time to understand these details
+        can make shopping more intentional and
+        reduce the number of pieces that are
+        purchased but rarely worn.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 06
+      ================================================== -->
+
+      <h2>
+        Leave space for personal expression
+      </h2>
+
+
+      <p>
+
+        A minimalist approach should never make
+        a wardrobe feel restrictive. Personal
+        style naturally includes favourite colours,
+        meaningful accessories, unusual details,
+        and occasional pieces that simply bring
+        joy.
+
+      </p>
+
+
+      <p>
+
+        A patterned scarf, a distinctive jacket,
+        or a pair of shoes in an unexpected colour
+        can bring personality to an otherwise
+        simple outfit.
+
+      </p>
+
+
+      <p>
+
+        These individual choices are what make
+        minimalist fashion feel personal rather
+        than uniform. A useful foundation can
+        provide consistency while still allowing
+        your preferences to evolve.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CONCLUSION
+      ================================================== -->
+
+      <h2>
+        Let simplicity become your own
+      </h2>
+
+
+      <p>
+
+        The beauty of minimalist fashion lies
+        in its thoughtful approach to everyday
+        clothing. It encourages attention to
+        comfort, versatility, fabric, and the
+        small details that make an outfit feel
+        complete.
+
+      </p>
+
+
+      <p>
+
+        Build around pieces that suit your routine,
+        explore combinations that feel natural,
+        and keep room for the details that express
+        your personality. Simplicity can offer
+        plenty of variety when every choice has
+        a reason to be there.
+
+      </p>
+
+
+
+      <!-- =================================================
+           BACK LINK
+      ================================================== -->
+
+      <div class="back-link">
+
+        <a href="fashion.html">
+          ← Back to Fashion
+        </a>
+
+      </div>
+
+
+    </article>
+
+  </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     SHARED FOOTER
+===================================================== -->
+
+<div id="footer"></div>
+
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+
+</body>
+</html>
