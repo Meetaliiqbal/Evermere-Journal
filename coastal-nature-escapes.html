@@ -1,0 +1,970 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>The Natural Beauty of Coastal Landscapes — Evermere Journal</title>
+
+<meta name="description" content="Discover the quiet beauty of coastal landscapes, from peaceful shorelines and sea breezes to rocky cliffs and the changing colors of the ocean.">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F0F1E9;
+  --sage:#7D8174;
+  --clay:#93846F;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* HERO */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--sage);
+}
+
+.article-hero h1{
+  max-width:900px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--sage);
+}
+
+
+/* ARTICLE */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* NATURE LIST */
+
+.nature-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--cream);
+  border:1px solid var(--line);
+}
+
+.nature-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.nature-list ul{
+  margin-left:18px;
+}
+
+.nature-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.nature-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* CTA */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#B8BCAC;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* NATURE NOTE */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#EEF0E8;
+  border-left:3px solid var(--sage);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(125,129,116,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* BACK LINK */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* ADSTERRA */
+
+.adsterra-banner{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:30px 0;
+  overflow:hidden;
+}
+
+.adsterra-mobile{
+  display:none;
+}
+
+.adsterra-desktop{
+  display:flex;
+}
+
+@media(max-width:650px){
+
+  .adsterra-desktop{
+    display:none;
+  }
+
+  .adsterra-mobile{
+    display:flex;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:44px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .nature-list{
+    padding:25px 22px;
+  }
+
+  .nature-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:39px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SHARED HEADER -->
+
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Nature &amp; Outdoors
+    </div>
+
+    <h1>
+      The Natural Beauty
+      of Coastal Landscapes
+    </h1>
+
+    <p class="article-intro">
+
+      From quiet sandy shores to rugged cliffs and
+      open horizons, coastal landscapes offer a
+      changing view of nature shaped by wind and water.
+
+    </p>
+
+    <div class="article-meta">
+
+      <span>Nature</span>
+      <span>6 min read</span>
+      <span>Evermere Journal</span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ARTICLE -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+      <p class="lead">
+
+        There is a particular calm in standing beside
+        the sea and watching the horizon stretch beyond
+        the shore. The movement of the waves, the open
+        sky, and the changing light create a landscape
+        that feels both expansive and peaceful.
+
+      </p>
+
+      <p>
+
+        Coastal places are never quite the same. Some
+        are defined by soft beaches and gentle dunes,
+        while others feature rocky headlands, steep
+        cliffs, or quiet stretches of shoreline.
+
+      </p>
+
+      <p>
+
+        Each setting has its own character, shaped by
+        the relationship between land, water, weather,
+        and time. Spending time along the coast offers
+        an opportunity to notice these natural details
+        at an unhurried pace.
+
+      </p>
+
+
+      <!-- ADSTERRA MOBILE -->
+
+      <div class="adsterra-banner adsterra-mobile">
+
+        <script>
+          atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+
+      </div>
+
+
+      <!-- ADSTERRA DESKTOP -->
+
+      <div class="adsterra-banner adsterra-desktop">
+
+        <script>
+          atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+
+      </div>
+
+
+      <!-- SECTION 01 -->
+
+      <h2>
+        Where the land meets the sea
+      </h2>
+
+      <p>
+
+        The coastline is a meeting place between two
+        constantly changing environments. Waves shape
+        the shore, tides reveal and cover sections of
+        sand, and wind gradually influences the form
+        of coastal landscapes.
+
+      </p>
+
+      <p>
+
+        In some places, the shoreline is smooth and
+        open. In others, rocks and cliffs create
+        dramatic edges where the water moves around
+        natural formations.
+
+      </p>
+
+      <p>
+
+        These differences make coastal walks interesting.
+        Even a familiar stretch of shore can look
+        different depending on the weather, tide,
+        and direction of the light.
+
+      </p>
+
+
+      <div class="nature-list">
+
+        <div class="nature-list-title">
+          Details to notice along the coast
+        </div>
+
+        <ul>
+
+          <li>
+            Patterns left behind by the movement of waves.
+          </li>
+
+          <li>
+            The shapes and textures of coastal rocks.
+          </li>
+
+          <li>
+            Sea grasses and plants growing near the shore.
+          </li>
+
+          <li>
+            Changing colors across the water and sky.
+          </li>
+
+          <li>
+            Birds moving above the shoreline.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- SECTION 02 -->
+
+      <h2>
+        The rhythm of the changing tides
+      </h2>
+
+      <p>
+
+        The sea follows a natural rhythm that changes
+        the appearance of the coastline throughout
+        the day. At one time, waves may reach close
+        to the shore, while at another, wider areas
+        of sand or rock become visible.
+
+      </p>
+
+      <p>
+
+        These changes reveal small details that are
+        easy to miss. Patterns in wet sand, shallow
+        pools between rocks, and the movement of
+        water around the shore all become part of
+        the coastal scene.
+
+      </p>
+
+      <p>
+
+        Watching the tide from a safe, suitable
+        viewpoint can be a simple way to appreciate
+        the connection between the sea and the land.
+
+      </p>
+
+
+      <!-- CTA AFTER SECTION 02 -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Find Your Coastal Inspiration
+        </div>
+
+        <h2>
+          Let the shoreline
+          set the pace.
+        </h2>
+
+        <p>
+
+          Discover more peaceful outdoor destinations,
+          nature-inspired escapes, and thoughtful ideas
+          for enjoying beautiful landscapes at a slower pace.
+
+        </p>
+
+        <a
+          href="natureidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Explore Coastal Inspirations
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+      <!-- SECTION 03 -->
+
+      <h2>
+        The colors of a coastal landscape
+      </h2>
+
+      <p>
+
+        Coastal scenery has a subtle range of colors.
+        The sea may appear deep blue, grey, or green
+        depending on the light and weather. Sand,
+        stones, and cliffs add softer natural tones
+        to the landscape.
+
+      </p>
+
+      <p>
+
+        The sky also plays an important role. A clear
+        morning can create bright reflections, while
+        cloudy conditions bring a softer atmosphere
+        and more muted shades.
+
+      </p>
+
+      <p>
+
+        As the day changes, the coastline takes on
+        different qualities. These gradual shifts
+        are part of what makes returning to the same
+        shore feel like a new experience.
+
+      </p>
+
+
+      <!-- NATURE NOTE -->
+
+      <div class="article-tip">
+
+        <p>
+
+          The coast is always changing, yet its quiet
+          beauty remains in the simple meeting of
+          open water, moving air, and solid ground.
+
+        </p>
+
+      </div>
+
+
+      <!-- SECTION 04 -->
+
+      <h2>
+        Discover the beauty of coastal walks
+      </h2>
+
+      <p>
+
+        A walk beside the sea offers many ways to
+        experience the landscape. Some paths follow
+        wide beaches, while others pass through
+        coastal grasslands or lead to viewpoints
+        above the water.
+
+      </p>
+
+      <p>
+
+        The best part of a coastal walk is often
+        the freedom to notice what is nearby.
+        You may find interesting rock formations,
+        changing patterns in the sand, or a quiet
+        place where the horizon seems especially wide.
+
+      </p>
+
+      <p>
+
+        Choosing established routes and following
+        local guidance helps make these walks more
+        enjoyable while protecting sensitive coastal
+        environments.
+
+      </p>
+
+
+      <!-- SECTION 05 -->
+
+      <h2>
+        Respect the power of the sea
+      </h2>
+
+      <p>
+
+        Coastal landscapes are beautiful, but they
+        are also shaped by powerful natural forces.
+        Tides, waves, wind, and changing weather
+        can affect conditions along the shore.
+
+      </p>
+
+      <p>
+
+        Before visiting, it is sensible to check
+        local weather and tide information. Keep
+        a safe distance from unstable cliff edges,
+        strong waves, and areas where access is
+        restricted.
+
+      </p>
+
+      <p>
+
+        Following marked paths and local safety
+        guidance allows you to enjoy the scenery
+        without taking unnecessary risks.
+
+      </p>
+
+
+      <!-- SECTION 06 -->
+
+      <h2>
+        Protect the shoreline
+      </h2>
+
+      <p>
+
+        Coastal environments provide habitats for
+        many plants, birds, and other wildlife.
+        Some areas are especially sensitive during
+        nesting and breeding seasons.
+
+      </p>
+
+      <p>
+
+        Small actions can help protect these places.
+        Carrying away litter, avoiding disturbance
+        to wildlife, and respecting protected areas
+        all contribute to a more thoughtful visit.
+
+      </p>
+
+      <p>
+
+        Leaving shells, plants, and natural materials
+        where they belong also helps preserve the
+        character of the shoreline.
+
+      </p>
+
+
+      <!-- CONCLUSION -->
+
+      <h2>
+        Return to the open horizon
+      </h2>
+
+      <p>
+
+        Coastal landscapes remind us that nature
+        is always moving and changing. The shoreline
+        shifts with the tides, the light changes
+        across the water, and the wind gives the
+        surrounding landscape its own atmosphere.
+
+      </p>
+
+      <p>
+
+        Whether it is a quiet beach, a rocky coast,
+        or a wide view across the sea, these places
+        offer a chance to slow down and appreciate
+        the natural world.
+
+      </p>
+
+      <p>
+
+        Sometimes all that is needed is a little time
+        beside the water, watching the waves and
+        allowing the open horizon to bring a sense
+        of calm to the day.
+
+      </p>
+
+
+      <!-- BACK LINK -->
+
+      <div class="back-link">
+
+        <a href="nature.html">
+          ← Back to Nature
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</main>
+
+
+<!-- SHARED FOOTER -->
+
+<div id="footer"></div>
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+</body>
+</html>
