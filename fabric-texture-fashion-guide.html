@@ -1,0 +1,1069 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<meta name="referrer" content="no-referrer">
+
+<title>The Beauty of Fabric and Texture — Evermere Journal</title>
+
+<meta
+  name="description"
+  content="Explore the beauty of fabric and texture in everyday fashion, from natural materials and soft layers to thoughtful combinations that bring depth to personal style."
+>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F2EFEA;
+  --warm:#ECE8E1;
+  --clay:#9A806E;
+  --clay-dark:#806756;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--clay);
+}
+
+.article-hero h1{
+  max-width:850px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(48px,6vw,76px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--clay);
+}
+
+
+/* =====================================================
+   ARTICLE
+===================================================== */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* =====================================================
+   FABRIC LIST
+===================================================== */
+
+.fabric-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--warm);
+  border:1px solid var(--line);
+}
+
+.fabric-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.fabric-list ul{
+  margin-left:18px;
+}
+
+.fabric-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.fabric-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#C2B3A6;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:
+    transform .25s ease,
+    background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* =====================================================
+   STYLE NOTE
+===================================================== */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#F1EEE8;
+  border-left:3px solid var(--clay);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(154,128,110,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* =====================================================
+   BACK
+===================================================== */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--clay-dark);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* =====================================================
+   MOBILE
+===================================================== */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:45px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .fabric-list{
+    padding:25px 22px;
+  }
+
+  .fabric-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:40px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     SHARED HEADER
+===================================================== -->
+
+<div id="header"></div>
+
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Fashion &amp; Style
+    </div>
+
+
+    <h1>
+      The Beauty of
+      Fabric and Texture
+    </h1>
+
+
+    <p class="article-intro">
+
+      Discover how different fabrics, natural materials,
+      and thoughtful textures can bring depth,
+      comfort, and character to everyday fashion.
+
+    </p>
+
+
+    <div class="article-meta">
+
+      <span>
+        Fashion
+      </span>
+
+      <span>
+        7 min read
+      </span>
+
+      <span>
+        Evermere Journal
+      </span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+
+<!-- =====================================================
+     ARTICLE
+===================================================== -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+
+      <p class="lead">
+
+        Fabric is one of the quiet details that gives
+        clothing its character. Beyond colour and shape,
+        the feel, movement, and texture of a material
+        can completely change how an outfit looks
+        and feels.
+
+      </p>
+
+
+      <p>
+
+        A soft knit can make an outfit feel relaxed,
+        while a crisp cotton shirt brings a sense of
+        structure. Linen has a naturally effortless
+        quality, and heavier fabrics can add warmth
+        and presence to simple combinations.
+
+      </p>
+
+
+      <p>
+
+        Understanding these differences makes it
+        easier to choose clothes that feel comfortable
+        and work naturally together. It also brings
+        more variety into a wardrobe without relying
+        on complicated designs or constant changes.
+
+      </p>
+
+
+<style>
+.adsterra-banner {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+  overflow: hidden;
+}
+
+.adsterra-mobile {
+  display: none;
+}
+
+.adsterra-desktop {
+  display: flex;
+}
+
+@media (max-width: 650px) {
+  .adsterra-desktop {
+    display: none;
+  }
+
+  .adsterra-mobile {
+    display: flex;
+  }
+}
+</style>
+
+<div class="adsterra-banner adsterra-mobile">
+<script>
+  atOptions = {
+    'key' : '5e7389eec83e9ea26406ae54b19b129f',
+    'format' : 'iframe',
+    'height' : 50,
+    'width' : 320,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+</div>
+
+<div class="adsterra-banner adsterra-desktop">
+<script>
+  atOptions = {
+    'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+</div>
+
+
+
+      <!-- =================================================
+           SECTION 01
+      ================================================== -->
+
+      <h2>
+        Understand the character of fabrics
+      </h2>
+
+
+      <p>
+
+        Every fabric has its own qualities. Some
+        materials feel light and breathable, while
+        others offer warmth, structure, or a more
+        flowing appearance.
+
+      </p>
+
+
+      <p>
+
+        Cotton is often appreciated for its everyday
+        comfort and versatility. Linen has a relaxed
+        texture that suits warm weather, while wool
+        and other heavier materials are useful when
+        extra warmth is needed.
+
+      </p>
+
+
+      <p>
+
+        These qualities are worth considering before
+        choosing a garment. The best material is not
+        simply the one that looks appealing in a
+        photograph, but the one that suits its purpose
+        and feels right for regular use.
+
+      </p>
+
+
+      <div class="fabric-list">
+
+        <div class="fabric-list-title">
+          Materials and their everyday qualities
+        </div>
+
+        <ul>
+
+          <li>
+            Cotton — comfortable, familiar, and
+            suitable for many everyday pieces.
+          </li>
+
+          <li>
+            Linen — naturally textured with a relaxed
+            appearance and breathable feel.
+          </li>
+
+          <li>
+            Wool — useful for warmth and adding
+            softness or structure to layered outfits.
+          </li>
+
+          <li>
+            Denim — dependable, versatile, and easy
+            to combine with different materials.
+          </li>
+
+          <li>
+            Silk — smooth and fluid, often bringing
+            a refined touch to simple outfits.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 02
+      ================================================== -->
+
+      <h2>
+        Create interest through texture
+      </h2>
+
+
+      <p>
+
+        Texture can make even a simple outfit feel
+        more considered. Combining materials with
+        different surfaces creates subtle contrast
+        without requiring bold colours or elaborate
+        patterns.
+
+      </p>
+
+
+      <p>
+
+        A soft knit paired with structured denim,
+        for example, creates a pleasing difference
+        in how each piece feels and falls. Similarly,
+        a smooth shirt can work beautifully with
+        a textured jacket or a woven accessory.
+
+      </p>
+
+
+      <p>
+
+        The idea is to let different materials
+        complement one another. A few thoughtful
+        contrasts can bring depth to an outfit while
+        keeping the overall appearance balanced.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CTA — END OF SECTION 02
+      ================================================== -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Explore Thoughtful Fashion
+        </div>
+
+
+        <h2>
+          Discover the beauty
+          in every detail.
+        </h2>
+
+
+        <p>
+
+          Explore fashion selections inspired by
+          beautiful materials, interesting textures,
+          and timeless everyday style.
+
+        </p>
+
+
+        <a
+          href="fashionidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Explore Fabric &amp; Style
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+
+      <!-- =================================================
+           SECTION 03
+      ================================================== -->
+
+      <h2>
+        Think about how fabrics work together
+      </h2>
+
+
+      <p>
+
+        A balanced outfit often includes materials
+        that offer different qualities. Combining
+        something soft with something structured
+        can make an outfit feel more complete.
+
+      </p>
+
+
+      <p>
+
+        Consider pairing a lightweight cotton top
+        with denim, or wearing a textured knit over
+        a smooth shirt. These combinations create
+        visual interest while remaining practical
+        for everyday life.
+
+      </p>
+
+
+      <p>
+
+        It is also useful to consider the weight
+        of each material. Lighter fabrics can sit
+        comfortably beneath heavier outer layers,
+        while bulky combinations may feel less
+        convenient for daily activities.
+
+      </p>
+
+
+
+      <!-- =================================================
+           STYLE NOTE
+      ================================================== -->
+
+      <div class="article-tip">
+
+        <p>
+
+          The beauty of a fabric is not only in
+          how it looks, but also in how naturally
+          it fits into the rhythm of everyday life.
+
+        </p>
+
+      </div>
+
+
+
+      <!-- =================================================
+           SECTION 04
+      ================================================== -->
+
+      <h2>
+        Choose materials for the season
+      </h2>
+
+
+      <p>
+
+        Seasonal dressing becomes easier when
+        fabric is considered alongside colour
+        and design. Lightweight materials are
+        often more comfortable in warmer weather,
+        while thicker fabrics provide useful
+        insulation during colder months.
+
+      </p>
+
+
+      <p>
+
+        During transitional seasons, layering
+        becomes especially helpful. A cotton shirt,
+        a light knit, or a comfortable jacket can
+        be combined depending on the temperature
+        throughout the day.
+
+      </p>
+
+
+      <p>
+
+        Paying attention to seasonal materials
+        helps clothes remain practical as well
+        as visually appealing.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 05
+      ================================================== -->
+
+      <h2>
+        Look beyond appearance
+      </h2>
+
+
+      <p>
+
+        A fabric may look beautiful but still
+        require more care than your routine allows.
+        Before choosing a garment, consider how
+        it should be washed, stored, and maintained.
+
+      </p>
+
+
+      <p>
+
+        Some materials need gentle washing or
+        careful handling, while others are easier
+        to maintain through regular wear. These
+        small practical details can make a real
+        difference over time.
+
+      </p>
+
+
+      <p>
+
+        Comfort matters too. Pay attention to
+        softness, breathability, movement, and
+        how a material feels throughout the day.
+        Clothes should support everyday activities
+        rather than make them more complicated.
+
+      </p>
+
+
+
+      <!-- =================================================
+           SECTION 06
+      ================================================== -->
+
+      <h2>
+        Build a wardrobe with lasting variety
+      </h2>
+
+
+      <p>
+
+        A wardrobe can feel varied without having
+        an overwhelming number of pieces. Different
+        textures and materials allow familiar
+        colours and silhouettes to look fresh
+        in new combinations.
+
+      </p>
+
+
+      <p>
+
+        A collection of cotton basics, textured
+        knitwear, dependable denim, and a few
+        carefully chosen outer layers can provide
+        plenty of possibilities throughout the year.
+
+      </p>
+
+
+      <p>
+
+        Over time, notice which materials you
+        enjoy wearing most. These preferences
+        can guide future choices and help you
+        create a wardrobe that feels consistent
+        without becoming repetitive.
+
+      </p>
+
+
+
+      <!-- =================================================
+           CONCLUSION
+      ================================================== -->
+
+      <h2>
+        Let texture tell its own story
+      </h2>
+
+
+      <p>
+
+        Fabric and texture are often the details
+        that make everyday fashion feel personal.
+        They influence comfort, movement, warmth,
+        and the overall character of an outfit.
+
+      </p>
+
+
+      <p>
+
+        Choose materials with care, explore
+        combinations that feel natural, and
+        remember that thoughtful style does
+        not depend on complicated designs.
+        Sometimes a simple outfit becomes
+        memorable through the quiet beauty
+        of the materials themselves.
+
+      </p>
+
+
+
+      <!-- =================================================
+           BACK LINK
+      ================================================== -->
+
+      <div class="back-link">
+
+        <a href="fashion.html">
+          ← Back to Fashion
+        </a>
+
+      </div>
+
+
+    </article>
+
+  </div>
+
+</main>
+
+
+
+<!-- =====================================================
+     SHARED FOOTER
+===================================================== -->
+
+<div id="footer"></div>
+
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+
+</body>
+</html>
