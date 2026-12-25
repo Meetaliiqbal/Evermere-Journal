@@ -1,0 +1,962 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+
+<title>Discovering the Beauty of Hidden Waterfalls — Evermere Journal</title>
+
+<meta name="description" content="Explore the peaceful beauty of hidden waterfalls, from forest streams and quiet pools to the natural landscapes that surround them.">
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root{
+  --dark:#34332E;
+  --soft-dark:#55524B;
+  --paper:#FBFAF7;
+  --cream:#F0F1E9;
+  --sage:#7D8174;
+  --clay:#93846F;
+  --body:#706D66;
+  --muted:#9A968E;
+  --line:rgba(52,51,46,.11);
+}
+
+*,
+*::before,
+*::after{
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html{
+  scroll-behavior:smooth;
+  -webkit-text-size-adjust:100%;
+}
+
+body{
+  background:var(--paper);
+  color:var(--dark);
+  font-family:"DM Sans",Arial,sans-serif;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+
+a{
+  color:inherit;
+  text-decoration:none;
+}
+
+#header,
+#footer{
+  width:100%;
+  display:block;
+}
+
+
+/* HERO */
+
+.article-hero{
+  background:var(--cream);
+  border-bottom:1px solid var(--line);
+}
+
+.article-hero-inner{
+  width:min(1000px,calc(100% - 40px));
+  margin:auto;
+  padding:95px 0 85px;
+  text-align:center;
+}
+
+.article-category{
+  display:inline-flex;
+  align-items:center;
+  gap:10px;
+  margin-bottom:24px;
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:3px;
+  text-transform:uppercase;
+}
+
+.article-category::before,
+.article-category::after{
+  content:"";
+  width:25px;
+  height:1px;
+  background:var(--sage);
+}
+
+.article-hero h1{
+  max-width:900px;
+  margin:auto;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(46px,6vw,74px);
+  font-weight:400;
+  line-height:1.04;
+  letter-spacing:-1.4px;
+}
+
+.article-intro{
+  max-width:650px;
+  margin:25px auto 0;
+  color:var(--body);
+  font-size:14px;
+  line-height:1.9;
+}
+
+.article-meta{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:18px;
+  margin-top:28px;
+  color:var(--muted);
+  font-size:9px;
+  letter-spacing:1px;
+  text-transform:uppercase;
+}
+
+.article-meta span{
+  display:flex;
+  align-items:center;
+  gap:18px;
+}
+
+.article-meta span:not(:last-child)::after{
+  content:"•";
+  color:var(--sage);
+}
+
+
+/* ARTICLE */
+
+.article-wrap{
+  width:min(760px,calc(100% - 40px));
+  margin:auto;
+  padding:75px 0 100px;
+}
+
+.article-body{
+  color:var(--body);
+  font-size:15px;
+  line-height:2;
+}
+
+.article-body p{
+  margin-bottom:27px;
+}
+
+.article-body .lead{
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:25px;
+  line-height:1.55;
+  margin-bottom:38px;
+}
+
+.article-body h2{
+  margin:55px 0 20px;
+  color:var(--dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:36px;
+  font-weight:400;
+  line-height:1.15;
+}
+
+
+/* NATURE LIST */
+
+.nature-list{
+  margin:38px 0 45px;
+  padding:30px 32px;
+  background:var(--cream);
+  border:1px solid var(--line);
+}
+
+.nature-list-title{
+  margin-bottom:18px;
+  color:var(--dark);
+  font-size:9px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.nature-list ul{
+  margin-left:18px;
+}
+
+.nature-list li{
+  margin-bottom:10px;
+  padding-left:5px;
+  color:var(--body);
+  font-size:12px;
+  line-height:1.8;
+}
+
+.nature-list li:last-child{
+  margin-bottom:0;
+}
+
+
+/* CTA */
+
+.article-cta{
+  position:relative;
+  overflow:hidden;
+  margin:42px 0 58px;
+  padding:48px 45px;
+  background:#34332E;
+  color:#F7F4EC;
+  text-align:center;
+}
+
+.article-cta::before{
+  content:"";
+  position:absolute;
+  width:220px;
+  height:220px;
+  right:-70px;
+  top:-100px;
+  border:1px solid rgba(255,255,255,.12);
+  border-radius:50%;
+}
+
+.article-cta::after{
+  content:"";
+  position:absolute;
+  width:140px;
+  height:140px;
+  left:-55px;
+  bottom:-70px;
+  border:1px solid rgba(255,255,255,.08);
+  border-radius:50%;
+}
+
+.cta-label{
+  position:relative;
+  z-index:2;
+  margin-bottom:13px;
+  color:#B8BCAC;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2.5px;
+  text-transform:uppercase;
+}
+
+.article-cta h2{
+  position:relative;
+  z-index:2;
+  max-width:600px;
+  margin:auto;
+  color:#F7F4EC;
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:clamp(30px,4vw,43px);
+  font-weight:400;
+  line-height:1.15;
+}
+
+.article-cta p{
+  position:relative;
+  z-index:2;
+  max-width:530px;
+  margin:15px auto 25px;
+  color:#C6C4BC;
+  font-size:11px;
+  line-height:1.8;
+}
+
+.cta-button{
+  position:relative;
+  z-index:2;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  min-height:45px;
+  padding:0 25px;
+  background:#F2EFE7;
+  color:#34332E;
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:1.8px;
+  text-transform:uppercase;
+  transition:transform .25s ease,background .25s ease;
+}
+
+.cta-button:hover{
+  transform:translateY(-2px);
+  background:#fff;
+}
+
+.cta-button span{
+  font-size:14px;
+}
+
+
+/* NATURE NOTE */
+
+.article-tip{
+  position:relative;
+  margin:48px 0;
+  padding:35px 38px 35px 45px;
+  background:#EEF0E8;
+  border-left:3px solid var(--sage);
+}
+
+.article-tip::before{
+  content:"“";
+  position:absolute;
+  left:14px;
+  top:20px;
+  color:rgba(125,129,116,.45);
+  font-family:Georgia,serif;
+  font-size:40px;
+}
+
+.article-tip p{
+  margin:0;
+  color:var(--soft-dark);
+  font-family:"DM Serif Display",Georgia,serif;
+  font-size:20px;
+  line-height:1.5;
+}
+
+
+/* BACK LINK */
+
+.back-link{
+  display:flex;
+  justify-content:center;
+  margin-top:55px;
+}
+
+.back-link a{
+  color:var(--sage);
+  font-size:8px;
+  font-weight:600;
+  letter-spacing:2px;
+  text-transform:uppercase;
+}
+
+.back-link a:hover{
+  color:var(--dark);
+}
+
+
+/* ADSTERRA */
+
+.adsterra-banner{
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin:30px 0;
+  overflow:hidden;
+}
+
+.adsterra-mobile{
+  display:none;
+}
+
+.adsterra-desktop{
+  display:flex;
+}
+
+@media(max-width:650px){
+
+  .adsterra-desktop{
+    display:none;
+  }
+
+  .adsterra-mobile{
+    display:flex;
+  }
+
+}
+
+
+/* MOBILE */
+
+@media(max-width:600px){
+
+  .article-hero-inner{
+    width:calc(100% - 30px);
+    padding:65px 0 58px;
+  }
+
+  .article-category{
+    margin-bottom:19px;
+  }
+
+  .article-hero h1{
+    font-size:44px;
+    line-height:1.05;
+    letter-spacing:-1px;
+  }
+
+  .article-intro{
+    margin-top:20px;
+    font-size:12.5px;
+    line-height:1.8;
+  }
+
+  .article-meta{
+    gap:8px 14px;
+    margin-top:22px;
+    font-size:8px;
+  }
+
+  .article-wrap{
+    width:calc(100% - 30px);
+    padding:55px 0 75px;
+  }
+
+  .article-body{
+    font-size:13px;
+    line-height:1.9;
+  }
+
+  .article-body .lead{
+    font-size:22px;
+    line-height:1.5;
+  }
+
+  .article-body h2{
+    margin-top:45px;
+    font-size:32px;
+  }
+
+  .nature-list{
+    padding:25px 22px;
+  }
+
+  .nature-list li{
+    font-size:11.5px;
+  }
+
+  .article-tip{
+    padding:28px 24px 28px 40px;
+  }
+
+  .article-tip p{
+    font-size:18px;
+  }
+
+  .article-cta{
+    margin:38px 0 48px;
+    padding:40px 22px;
+  }
+
+  .article-cta h2{
+    font-size:31px;
+  }
+
+  .article-cta p{
+    font-size:10.5px;
+  }
+
+  .cta-button{
+    width:100%;
+  }
+
+}
+
+@media(max-width:375px){
+
+  .article-hero h1{
+    font-size:39px;
+  }
+
+}
+
+@media(prefers-reduced-motion:reduce){
+
+  html{
+    scroll-behavior:auto;
+  }
+
+  .cta-button{
+    transition:none;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- SHARED HEADER -->
+
+<div id="header"></div>
+
+
+<!-- HERO -->
+
+<header class="article-hero">
+
+  <div class="article-hero-inner">
+
+    <div class="article-category">
+      Nature &amp; Outdoors
+    </div>
+
+    <h1>
+      Discovering the Beauty
+      of Hidden Waterfalls
+    </h1>
+
+    <p class="article-intro">
+
+      Tucked between wooded paths and rocky landscapes,
+      hidden waterfalls offer a peaceful reminder of
+      nature's quiet movement and timeless beauty.
+
+    </p>
+
+    <div class="article-meta">
+
+      <span>Nature</span>
+      <span>6 min read</span>
+      <span>Evermere Journal</span>
+
+    </div>
+
+  </div>
+
+</header>
+
+
+<!-- ARTICLE -->
+
+<main>
+
+  <div class="article-wrap">
+
+    <article class="article-body">
+
+      <p class="lead">
+
+        Some of nature's most memorable places are not
+        immediately visible. A waterfall may be hidden
+        beyond a wooded trail, beneath a rocky hillside,
+        or along a stream that becomes louder as the
+        landscape gradually opens.
+
+      </p>
+
+      <p>
+
+        Unlike large and widely known viewpoints, smaller
+        waterfalls often feel connected to their surroundings.
+        Trees frame the water, moss grows along damp stones,
+        and nearby streams continue their quiet journey.
+
+      </p>
+
+      <p>
+
+        The appeal is not only in the falling water itself.
+        It is also in the atmosphere around it: the cool air,
+        the movement of leaves, and the sound of water
+        travelling through a natural landscape.
+
+      </p>
+
+
+      <!-- ADSTERRA MOBILE -->
+
+      <div class="adsterra-banner adsterra-mobile">
+
+        <script>
+          atOptions = {
+            'key' : '5e7389eec83e9ea26406ae54b19b129f',
+            'format' : 'iframe',
+            'height' : 50,
+            'width' : 320,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/5e7389eec83e9ea26406ae54b19b129f"></script>
+
+      </div>
+
+
+      <!-- ADSTERRA DESKTOP -->
+
+      <div class="adsterra-banner adsterra-desktop">
+
+        <script>
+          atOptions = {
+            'key' : '6b26d36be2ae4ee4f091b2dabaadc452',
+            'format' : 'iframe',
+            'height' : 90,
+            'width' : 728,
+            'params' : {}
+          };
+        </script>
+
+        <script src="https://bauval.org/22/6b26d36be2ae4ee4f091b2dabaadc452"></script>
+
+      </div>
+
+
+      <!-- SECTION 01 -->
+
+      <h2>
+        Where quiet water meets the landscape
+      </h2>
+
+      <p>
+
+        Waterfalls are shaped by the land around them.
+        Some flow over broad stone ledges, while others
+        move through narrow channels and descend between
+        layers of rock.
+
+      </p>
+
+      <p>
+
+        The surrounding environment gives every waterfall
+        a distinct character. In a forest, branches and
+        leaves may frame the falling water. In a rocky
+        setting, the landscape can feel open and dramatic.
+
+      </p>
+
+      <p>
+
+        Even a modest cascade can become a beautiful
+        feature when viewed as part of its wider setting.
+        The rocks, plants, stream, and changing light
+        all contribute to the scene.
+
+      </p>
+
+
+      <div class="nature-list">
+
+        <div class="nature-list-title">
+          Details to notice near a waterfall
+        </div>
+
+        <ul>
+
+          <li>
+            The way sunlight moves across the falling water.
+          </li>
+
+          <li>
+            Moss and small plants growing around damp rocks.
+          </li>
+
+          <li>
+            Patterns created by flowing streams.
+          </li>
+
+          <li>
+            The changing sounds of water along the path.
+          </li>
+
+          <li>
+            Trees and natural textures surrounding the cascade.
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <!-- SECTION 02 -->
+
+      <h2>
+        The peaceful rhythm of flowing water
+      </h2>
+
+      <p>
+
+        There is something naturally absorbing about
+        watching water move. It follows the shape of
+        the land, passes over stones, and gathers in
+        quiet pools before continuing downstream.
+
+      </p>
+
+      <p>
+
+        The sound changes depending on the size and
+        shape of the waterfall. A small cascade may
+        create a gentle trickling sound, while a wider
+        flow can fill the surrounding space with a
+        steady natural rhythm.
+
+      </p>
+
+      <p>
+
+        Taking a moment to listen can make the experience
+        feel more complete. Instead of rushing to take
+        photographs or move to the next viewpoint,
+        simply observing the water can be rewarding.
+
+      </p>
+
+
+      <!-- CTA AFTER SECTION 02 -->
+
+      <aside class="article-cta">
+
+        <div class="cta-label">
+          Explore the Outdoors
+        </div>
+
+        <h2>
+          Find your next
+          peaceful escape.
+        </h2>
+
+        <p>
+
+          Discover more inspiring outdoor landscapes,
+          quiet natural destinations, and thoughtful
+          ideas for spending time among the beauty
+          of the natural world.
+
+        </p>
+
+        <a
+          href="natureidea.html"
+          class="cta-button"
+          target="_blank"
+          rel="noopener noreferrer"
+          referrerpolicy="no-referrer"
+        >
+
+          Discover Nature Escapes
+
+          <span>→</span>
+
+        </a>
+
+      </aside>
+
+
+      <!-- SECTION 03 -->
+
+      <h2>
+        The beauty of the surrounding details
+      </h2>
+
+      <p>
+
+        A waterfall is only one part of the landscape.
+        Its surroundings often contain just as many
+        interesting details, from small ferns and
+        moss-covered stones to branches shaped by
+        years of changing weather.
+
+      </p>
+
+      <p>
+
+        Nearby pools may reflect the trees above them,
+        while sunlight creates shifting patterns on
+        the water's surface. These small details give
+        the setting a sense of depth and character.
+
+      </p>
+
+      <p>
+
+        Looking beyond the main cascade can reveal
+        why these places feel so connected to nature.
+        Every element contributes to the atmosphere.
+
+      </p>
+
+
+      <!-- NATURE NOTE -->
+
+      <div class="article-tip">
+
+        <p>
+
+          A waterfall is more than a beautiful view.
+          It is part of a living landscape, shaped by
+          water, stone, plants, and the passing seasons.
+
+        </p>
+
+      </div>
+
+
+      <!-- SECTION 04 -->
+
+      <h2>
+        Take the path with care
+      </h2>
+
+      <p>
+
+        Reaching a secluded waterfall can sometimes
+        involve uneven paths, slippery surfaces, or
+        changing weather. A peaceful visit begins
+        with choosing an accessible route and
+        understanding the conditions.
+
+      </p>
+
+      <p>
+
+        Follow marked trails, respect local signs,
+        and avoid approaching unstable edges or
+        entering water where conditions are uncertain.
+        Some natural areas also have seasonal access
+        restrictions that help protect visitors and
+        the surrounding environment.
+
+      </p>
+
+      <p>
+
+        Staying on established paths helps preserve
+        delicate vegetation and reduces disturbance
+        to the landscape.
+
+      </p>
+
+
+      <!-- SECTION 05 -->
+
+      <h2>
+        Notice the changing atmosphere
+      </h2>
+
+      <p>
+
+        The appearance of a waterfall can change
+        throughout the day. Morning light may create
+        a soft atmosphere around the trees, while
+        afternoon sunlight can bring brighter
+        reflections to the water.
+
+      </p>
+
+      <p>
+
+        Seasonal changes also influence the surrounding
+        landscape. Fresh greenery, autumn leaves, and
+        different water levels can make familiar places
+        feel new again.
+
+      </p>
+
+      <p>
+
+        These changes are part of the experience.
+        A waterfall is never entirely separate from
+        the weather and landscape around it.
+
+      </p>
+
+
+      <!-- SECTION 06 -->
+
+      <h2>
+        Leave the landscape undisturbed
+      </h2>
+
+      <p>
+
+        Natural places remain beautiful when visitors
+        treat them with care. Carrying away litter,
+        respecting local rules, and avoiding damage
+        to plants and rocks all help protect these
+        environments.
+
+      </p>
+
+      <p>
+
+        It is also worth remembering that quiet natural
+        areas are habitats for wildlife. Keeping a
+        respectful distance and avoiding unnecessary
+        noise allows the surroundings to remain
+        peaceful for other visitors and animals.
+
+      </p>
+
+
+      <!-- CONCLUSION -->
+
+      <h2>
+        Let the water lead you back to stillness
+      </h2>
+
+      <p>
+
+        Hidden waterfalls remind us that beautiful
+        places do not always need to be grand or widely
+        known. Sometimes a quiet stream, a shaded path,
+        and the sound of falling water are enough to
+        create a memorable outdoor experience.
+
+      </p>
+
+      <p>
+
+        Their appeal comes from the way everything
+        works together: the movement of water, the
+        texture of stone, the surrounding greenery,
+        and the changing light.
+
+      </p>
+
+      <p>
+
+        When we take time to notice these details,
+        even a small waterfall can become a reminder
+        of nature's quiet beauty and the value of
+        slowing down.
+
+      </p>
+
+
+      <!-- BACK LINK -->
+
+      <div class="back-link">
+
+        <a href="nature.html">
+          ← Back to Nature
+        </a>
+
+      </div>
+
+    </article>
+
+  </div>
+
+</main>
+
+
+<!-- SHARED FOOTER -->
+
+<div id="footer"></div>
+
+<script src="header.js" defer></script>
+<script src="footer.js" defer></script>
+
+</body>
+</html>
